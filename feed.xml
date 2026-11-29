@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Sun, 29 Nov 2026 10:18:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:12:12 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Battle Against the Sea Demon King in the Ice Sea | Japanese Story for Beginners (JLPT N5)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/uZkuNJzZr4g.html</link>
+      <guid isPermaLink="false">sjl-uZkuNJzZr4g</guid>
+      <pubDate>Sun, 29 Nov 2026 21:10:07 +0000</pubDate>
+      <description>Master practical Japanese through an exciting fantasy adventure story! 🇯🇵 This video features 10 connected episodes designed for beginner to intermediate learners (JLPT N5). 💬 Thank you for watching! If this lesson helped you, please leave a comment—it keeps me motivated! 😊
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=uZkuNJzZr4g
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/uZkuNJzZr4g.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v195.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Battle Against the Sea Demon King in the Ice Sea | Japanese Story for Beginners (JLPT N5)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master practical Japanese through an exciting fantasy adventure story! 🇯🇵 This video features 10 connected episodes designed for beginner to intermediate learners (JLPT N5). 💬 Thank you for watching! If this lesson helped you, please leave a comment—it keeps me motivated! 😊
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=uZkuNJzZr4g
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/uZkuNJzZr4g.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v195.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>59:45</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/uZkuNJzZr4g.mp3" length="57367969" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Winter Trip to Nagano's Snow Monkeys &amp; Hot Springs | Real Japanese for Beginners (JLPT N5)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/ab3JR2EH0kI.html</link>
