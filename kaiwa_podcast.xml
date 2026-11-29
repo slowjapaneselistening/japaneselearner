@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Sat, 28 Nov 2026 17:07:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:36:00 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>JLPT N4 Japanese Vocabulary: 74 Shopping, Money &amp; Daily Life Words (11 Audio + 23 CC)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/yIOzC6AzH9c.html</link>
+      <guid isPermaLink="false">sjl-yIOzC6AzH9c</guid>
+      <pubDate>Sun, 29 Nov 2026 07:33:32 +0000</pubDate>
+      <description>Master 74 essential JLPT N4 Japanese vocabulary words for shopping, money, and everyday life! 🇯🇵 Every word includes natural example sentences, slow &amp; normal Japanese audio, and 11-language audio tracks + 23-language subtitles! 💬 Thank you for watching! If this lesson helped you, please leave a comm
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=yIOzC6AzH9c
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/yIOzC6AzH9c.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v193.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>JLPT N4 Japanese Vocabulary: 74 Shopping, Money &amp; Daily Life Words (11 Audio + 23 CC)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master 74 essential JLPT N4 Japanese vocabulary words for shopping, money, and everyday life! 🇯🇵 Every word includes natural example sentences, slow &amp; normal Japanese audio, and 11-language audio tracks + 23-language subtitles! 💬 Thank you for watching! If this lesson helped you, please leave a comm
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=yIOzC6AzH9c
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/yIOzC6AzH9c.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v193.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>35:33</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/yIOzC6AzH9c.mp3" length="34128185" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Nara 1-Day Trip: Kimono, Deer &amp; Wagashi | Real Japanese for Beginners (JLPT N5)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/tT5z3BwfvtY.html</link>
