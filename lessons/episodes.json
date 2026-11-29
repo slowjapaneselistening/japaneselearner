@@ -232,5 +232,18 @@
     "mp3_bytes": 34128185,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/yIOzC6AzH9c.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v193.0.0"
+  },
+  {
+    "id": "ab3JR2EH0kI",
+    "video_id": "ab3JR2EH0kI",
+    "title": "Winter Trip to Nagano's Snow Monkeys & Hot Springs | Real Japanese for Beginners (JLPT N5)",
+    "summary": "Master practical Japanese through natural dialogues! 🇯🇵 This video covers essential everyday conversations suitable for beginner to intermediate learners (JLPT N5). 💬 Thank you for watching! If this lesson helped you, please leave a comment—it keeps me motivated! 😊",
+    "category": "dialogue",
+    "published_iso": "2026-11-29T10:18:19.220082+00:00",
+    "pub_date_rfc2822": "Sun, 29 Nov 2026 10:18:19 +0000",
+    "duration_sec": 1162,
+    "mp3_bytes": 18593896,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/ab3JR2EH0kI.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v194.0.0"
   }
 ]
