@@ -427,5 +427,18 @@
     "mp3_bytes": 60630559,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/duFA5dMBrIs.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v206.0.0"
+  },
+  {
+    "id": "cLGCc3d5bfk",
+    "video_id": "cLGCc3d5bfk",
+    "title": "Kamakura Day Trip: Enoden Train, Shrine & Pottery | Real Japanese Conversations (JLPT N5-N4)",
+    "summary": "Master practical Japanese through natural dialogues! 🇯🇵 This video covers essential everyday conversations suitable for beginner to intermediate learners (JLPT N5-N4). 💬 Thank you for watching! If this lesson helped you, please leave a comment—it keeps me motivated! 😊",
+    "category": "dialogue",
+    "published_iso": "2026-12-05T23:35:42.321091+00:00",
+    "pub_date_rfc2822": "Sat, 05 Dec 2026 23:35:42 +0000",
+    "duration_sec": 2702,
+    "mp3_bytes": 43234261,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/cLGCc3d5bfk.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v205.0.0"
   }
 ]
