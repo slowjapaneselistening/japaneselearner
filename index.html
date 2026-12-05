@@ -203,47 +203,62 @@
                         class="w-full sm:w-56 px-3.5 py-2 rounded-xl border border-gray-300 bg-white text-sm focus:ring-2 focus:ring-blue-500 outline-none">
                 </div>
             </div>
-            <!-- ★ 会員向け Anki 導入・使い方ガイド（12言語対応） -->
-            <div id="anki-guide-box" class="bg-indigo-50/80 border border-indigo-200 rounded-2xl p-4 sm:p-5 space-y-3">
-                <div class="flex items-center justify-between gap-2">
-                    <div class="flex items-center gap-2 text-indigo-900 font-bold text-sm sm:text-base">
+            <!-- ★ フラッシュカードの使い方ガイド（学習アプリ / Ankiアプリ・24言語対応・通常は折りたたみ） -->
+            <div id="anki-guide-box" class="bg-indigo-50/80 border border-indigo-200 rounded-2xl p-3 sm:p-4 space-y-3">
+                <button id="anki-guide-toggle" type="button" onclick="toggleAnkiGuide()"
+                    class="w-full flex items-center justify-between gap-2 text-left">
+                    <span class="flex items-center gap-2 text-indigo-900 font-bold text-sm sm:text-base">
                         <i class="fa-solid fa-circle-info text-indigo-600"></i>
-                        <span id="anki-guide-title">How to Download &amp; Use Anki Decks</span>
+                        <span id="anki-guide-title">How to Use the Flashcards</span>
+                    </span>
+                    <span class="shrink-0 text-xs font-semibold text-indigo-700 bg-white border border-indigo-200 px-2.5 py-1 rounded-lg flex items-center gap-1">
+                        <span id="anki-guide-toggle-text">Show Guide</span>
+                        <i id="anki-guide-chevron" class="fa-solid fa-chevron-down text-[10px]"></i>
+                    </span>
+                </button>
+                <div id="anki-guide-body" class="hidden space-y-3 text-xs sm:text-sm text-gray-700">
+                    <!-- ① 学習アプリを使う場合 -->
+                    <div class="bg-white rounded-xl border border-blue-200 p-3.5 space-y-2">
+                        <div id="guide-app-title" class="font-bold text-blue-800 text-xs sm:text-sm flex items-center gap-1.5"></div>
+                        <ol class="text-xs text-gray-600 space-y-1 leading-relaxed list-decimal pl-5">
+                            <li id="guide-app-step1"></li>
+                            <li id="guide-app-step2"></li>
+                            <li id="guide-app-step3"></li>
+                        </ol>
+                        <p id="guide-app-tip" class="text-[11px] text-blue-700 bg-blue-50 rounded-lg px-2.5 py-1.5 leading-relaxed"></p>
                     </div>
-                    <button id="anki-guide-toggle" type="button" onclick="toggleAnkiGuide()"
-                        class="text-xs font-semibold text-indigo-700 hover:text-indigo-900 bg-white border border-indigo-200 px-2.5 py-1 rounded-lg transition">
-                        <span id="anki-guide-toggle-text">Hide</span>
-                    </button>
-                </div>
-                <div id="anki-guide-body" class="space-y-3 text-xs sm:text-sm text-gray-700">
-                    <div class="bg-amber-50 border border-amber-200 text-amber-900 rounded-xl px-3.5 py-2.5 font-medium flex items-start gap-2">
-                        <i class="fa-solid fa-triangle-exclamation text-amber-600 mt-0.5"></i>
-                        <span id="anki-guide-warn"></span>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">
-                        <div class="bg-white rounded-xl border border-indigo-100 p-3.5 space-y-2">
-                            <div id="anki-step1-title" class="font-bold text-indigo-800 text-xs sm:text-sm"></div>
-                            <p id="anki-step1-desc" class="text-xs text-gray-600 leading-relaxed"></p>
-                            <div class="flex flex-wrap gap-1.5 pt-1">
-                                <a href="https://play.google.com/store/apps/details?id=com.ichi2.anki" target="_blank" rel="noopener"
-                                   class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-semibold transition">Android (Free)</a>
-                                <a href="https://apps.apple.com/us/app/ankimobile-flashcards/id373493387" target="_blank" rel="noopener"
-                                   class="px-2.5 py-1 rounded-lg bg-gray-800 hover:bg-gray-900 text-white text-[11px] font-semibold transition">iPhone / iPad</a>
-                                <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener"
-                                   class="px-2.5 py-1 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-[11px] font-semibold transition">PC (Free)</a>
+                    <!-- ② Ankiアプリを使う場合 -->
+                    <div class="bg-white rounded-xl border border-indigo-100 p-3.5 space-y-2.5">
+                        <div id="guide-anki-title" class="font-bold text-indigo-800 text-xs sm:text-sm"></div>
+                        <div class="bg-amber-50 border border-amber-200 text-amber-900 rounded-lg px-3 py-2 font-medium flex items-start gap-2 text-xs">
+                            <i class="fa-solid fa-triangle-exclamation text-amber-600 mt-0.5"></i>
+                            <span id="anki-guide-warn"></span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">
+                            <div class="rounded-xl border border-indigo-100 bg-indigo-50/40 p-3 space-y-2">
+                                <div id="anki-step1-title" class="font-bold text-indigo-800 text-xs"></div>
+                                <p id="anki-step1-desc" class="text-xs text-gray-600 leading-relaxed"></p>
+                                <div class="flex flex-wrap gap-1.5 pt-1">
+                                    <a href="https://play.google.com/store/apps/details?id=com.ichi2.anki" target="_blank" rel="noopener"
+                                       class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-semibold transition">Android (Free)</a>
+                                    <a href="https://apps.apple.com/us/app/ankimobile-flashcards/id373493387" target="_blank" rel="noopener"
+                                       class="px-2.5 py-1 rounded-lg bg-gray-800 hover:bg-gray-900 text-white text-[11px] font-semibold transition">iPhone / iPad</a>
+                                    <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener"
+                                       class="px-2.5 py-1 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-[11px] font-semibold transition">PC (Free)</a>
+                                </div>
                             </div>
-                        </div>
-                        <div class="bg-white rounded-xl border border-indigo-100 p-3.5 space-y-1.5">
-                            <div id="anki-step2-title" class="font-bold text-indigo-800 text-xs sm:text-sm"></div>
-                            <p id="anki-step2-desc" class="text-xs text-gray-600 leading-relaxed"></p>
-                        </div>
-                        <div class="bg-white rounded-xl border border-indigo-100 p-3.5 space-y-1.5">
-                            <div id="anki-step3-title" class="font-bold text-indigo-800 text-xs sm:text-sm"></div>
-                            <ul class="text-xs text-gray-600 space-y-1 leading-relaxed list-disc pl-4">
-                                <li id="anki-step3-android"></li>
-                                <li id="anki-step3-ios"></li>
-                                <li id="anki-step3-pc"></li>
-                            </ul>
+                            <div class="rounded-xl border border-indigo-100 bg-indigo-50/40 p-3 space-y-1.5">
+                                <div id="anki-step2-title" class="font-bold text-indigo-800 text-xs"></div>
+                                <p id="anki-step2-desc" class="text-xs text-gray-600 leading-relaxed"></p>
+                            </div>
+                            <div class="rounded-xl border border-indigo-100 bg-indigo-50/40 p-3 space-y-1.5">
+                                <div id="anki-step3-title" class="font-bold text-indigo-800 text-xs"></div>
+                                <ul class="text-xs text-gray-600 space-y-1 leading-relaxed list-disc pl-4">
+                                    <li id="anki-step3-android"></li>
+                                    <li id="anki-step3-ios"></li>
+                                    <li id="anki-step3-pc"></li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -412,6 +427,7 @@
         </section>
     </div>
 
+    <script src="portal_i18n.js?v=20261205"></script>
     <script>
         // =========================================================
         // ★ GAS 中継エンドポイント設定
@@ -436,21 +452,33 @@
 
 
         // =========================================================
-        // ★ ポータル全体 多言語UI辞書（12言語対応・ブラウザ言語自動判定）
+        // ★ ポータル全体 多言語UI辞書（24言語対応・ブラウザ言語自動判定）
         // =========================================================
         const UI_LANG_OPTIONS = [
             { code: 'en', label: 'English' },
             { code: 'ja', label: '日本語' },
-            { code: 'vi', label: 'Tiếng Việt' },
-            { code: 'id', label: 'Bahasa Indonesia' },
-            { code: 'ko', label: '한국어' },
             { code: 'zh-Hant', label: '繁體中文' },
             { code: 'zh-Hans', label: '简体中文' },
+            { code: 'ko', label: '한국어' },
+            { code: 'id', label: 'Bahasa Indonesia' },
+            { code: 'vi', label: 'Tiếng Việt' },
             { code: 'th', label: 'ไทย' },
             { code: 'es', label: 'Español' },
             { code: 'pt', label: 'Português' },
             { code: 'fr', label: 'Français' },
-            { code: 'my', label: 'မြန်မာ' }
+            { code: 'km', label: 'ខ្មែរ' },
+            { code: 'my', label: 'မြန်မာ' },
+            { code: 'ne', label: 'नेपाली' },
+            { code: 'bn', label: 'বাংলা' },
+            { code: 'si', label: 'සිංහල' },
+            { code: 'hi', label: 'हिन्दी' },
+            { code: 'ta', label: 'தமிழ்' },
+            { code: 'ar', label: 'العربية' },
+            { code: 'ru', label: 'Русский' },
+            { code: 'ms', label: 'Bahasa Melayu' },
+            { code: 'de', label: 'Deutsch' },
+            { code: 'it', label: 'Italiano' },
+            { code: 'pl', label: 'Polski' }
         ];
 
         const UI_TEXT = {
@@ -1011,21 +1039,35 @@
             }
         };
 
-        let ankiGuideOpen = true;
+        let ankiGuideOpen = false;
+        function getGuideText(langCode) {
+            const G = (window.PORTAL_I18N && window.PORTAL_I18N.guide) || {};
+            const base = Object.assign({}, ANKI_GUIDE_TEXT.en, G.en || {});
+            const old = ANKI_GUIDE_TEXT[langCode] || {};
+            return Object.assign(base, old, G[langCode] || {});
+        }
         function toggleAnkiGuide() {
             ankiGuideOpen = !ankiGuideOpen;
             const body = document.getElementById('anki-guide-body');
             const toggleText = document.getElementById('anki-guide-toggle-text');
-            const g = ANKI_GUIDE_TEXT[portalState.uiLang] || ANKI_GUIDE_TEXT.en;
+            const chevron = document.getElementById('anki-guide-chevron');
+            const g = getGuideText(portalState.uiLang);
             if (body) body.classList.toggle('hidden', !ankiGuideOpen);
             if (toggleText) toggleText.textContent = ankiGuideOpen ? g.hide : g.show;
+            if (chevron) chevron.className = `fa-solid ${ankiGuideOpen ? 'fa-chevron-up' : 'fa-chevron-down'} text-[10px]`;
         }
 
         function applyAnkiGuideText(langCode) {
-            const g = ANKI_GUIDE_TEXT[langCode] || ANKI_GUIDE_TEXT.en;
-            const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-            set('anki-guide-title', g.title);
+            const g = getGuideText(langCode);
+            const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val || ''; };
+            set('anki-guide-title', g.guideTitle || g.title);
             set('anki-guide-toggle-text', ankiGuideOpen ? g.hide : g.show);
+            set('guide-app-title', g.appTitle);
+            set('guide-app-step1', g.appStep1);
+            set('guide-app-step2', g.appStep2);
+            set('guide-app-step3', g.appStep3);
+            set('guide-app-tip', g.appTip);
+            set('guide-anki-title', g.ankiTitle);
             set('anki-guide-warn', g.warn);
             set('anki-step1-title', g.s1Title);
             set('anki-step1-desc', g.s1Desc);
@@ -1037,23 +1079,23 @@
             set('anki-step3-pc', g.s3Pc);
         }
 
+        // ★ 24言語拡張（portal_i18n.js）を UI_TEXT にマージ
+        if (window.PORTAL_I18N && window.PORTAL_I18N.ui) {
+            Object.entries(window.PORTAL_I18N.ui).forEach(([code, dict]) => {
+                UI_TEXT[code] = Object.assign({}, UI_TEXT[code] || {}, dict);
+            });
+        }
+
         const UI_LANG_STORAGE = 'sjl_ui_lang';
 
         function detectDefaultUiLang() {
             const saved = localStorage.getItem(UI_LANG_STORAGE);
             if (saved && UI_TEXT[saved]) return saved;
             const nav = (navigator.language || 'en').toLowerCase();
-            if (nav.startsWith('ja')) return 'ja';
-            if (nav.startsWith('vi')) return 'vi';
-            if (nav.startsWith('id')) return 'id';
-            if (nav.startsWith('ko')) return 'ko';
             if (nav.includes('tw') || nav.includes('hk') || nav.includes('hant')) return 'zh-Hant';
             if (nav.startsWith('zh')) return 'zh-Hans';
-            if (nav.startsWith('th')) return 'th';
-            if (nav.startsWith('es')) return 'es';
-            if (nav.startsWith('pt')) return 'pt';
-            if (nav.startsWith('fr')) return 'fr';
-            if (nav.startsWith('my')) return 'my';
+            const short = nav.split(/[-_]/)[0];
+            if (UI_TEXT[short]) return short;
             return 'en';
         }
 
@@ -1066,6 +1108,8 @@
             const valid = UI_TEXT[langCode] ? langCode : 'en';
             portalState.uiLang = valid;
             localStorage.setItem(UI_LANG_STORAGE, valid);
+            document.documentElement.lang = valid;
+            document.documentElement.dir = valid === 'ar' ? 'rtl' : 'ltr';
 
             document.querySelectorAll('.ui-lang-select').forEach(sel => { sel.value = valid; });
             document.getElementById('auth-desc').textContent = t('authDesc');
