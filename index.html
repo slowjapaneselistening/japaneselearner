@@ -1777,6 +1777,7 @@
             const params = new URLSearchParams();
             params.set('ankiId', fid);
             if (deckTitle) params.set('ankiName', deckTitle);
+            if (portalState && portalState.uiLang) params.set('lang', portalState.uiLang);
             return `https://slowjapaneselistening.github.io/slowjapanese/?${params.toString()}`;
         }
 
@@ -1820,8 +1821,8 @@
                                 <div class="flex items-center gap-2 flex-wrap">
                                     ${crossBtns}
                                     ${studyUrl ? `<a href="${escapeHtml(studyUrl)}" target="_blank" rel="noopener"
-                                       class="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold transition text-center shrink-0">
-                                        <i class="fa-solid fa-mobile-screen-button mr-1.5"></i>${escapeHtml(t('openStudyApp'))}
+                                       class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition text-center shrink-0">
+                                        <i class="fa-solid fa-headphones-simple mr-1.5"></i>${escapeHtml(t('openStudyApp'))}
                                     </a>` : ''}
                                     <a href="${escapeHtml(it.downloadUrl)}" target="_blank" rel="noopener"
                                        class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition text-center shrink-0">
@@ -1846,27 +1847,41 @@
                         </button>
                         <div class="${isOpen ? '' : 'hidden'} px-4 pb-4 pt-2 border-t border-gray-100 space-y-3">
                             ${crossBtns ? `<div class="flex items-center gap-2 flex-wrap">${crossBtns}</div>` : ''}
-                            <div class="flex flex-wrap gap-2">
-                                ${filteredFiles.map(f => {
-                                    const deckLabel = `${it.title || it.name || 'Anki Deck'} (${f.lang})`;
-                                    const studyUrl = buildAnkiStudyAppUrl(f, deckLabel);
-                                    return `
-                                    <div class="inline-flex items-center rounded-xl border border-gray-200 bg-gray-50 overflow-hidden text-xs font-semibold">
-                                        ${studyUrl ? `<a href="${escapeHtml(studyUrl)}" target="_blank" rel="noopener"
-                                           class="px-3 py-1.5 bg-amber-50 hover:bg-amber-600 text-amber-800 hover:text-white transition flex items-center gap-1.5"
-                                           title="${escapeHtml(t('openStudyApp'))}">
-                                            <i class="fa-solid fa-mobile-screen-button text-[11px]"></i>
+                            <div class="bg-blue-50/70 border border-blue-100 rounded-xl p-3 space-y-2">
+                                <div class="text-xs font-bold text-blue-800 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-headphones-simple"></i>
+                                    <span>${escapeHtml(t('openStudyApp'))}</span>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    ${filteredFiles.map(f => {
+                                        const deckLabel = `${it.title || it.name || 'Anki Deck'} (${f.lang})`;
+                                        const studyUrl = buildAnkiStudyAppUrl(f, deckLabel);
+                                        if (!studyUrl) return '';
+                                        return `
+                                        <a href="${escapeHtml(studyUrl)}" target="_blank" rel="noopener"
+                                           class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition flex items-center gap-1.5 shadow-sm">
+                                            <i class="fa-solid fa-play text-[9px]"></i>
                                             <span>${escapeHtml(f.lang)}</span>
-                                        </a>` : `<span class="px-3 py-1.5 text-gray-700">${escapeHtml(f.lang)}</span>`}
-                                        <a href="${escapeHtml(f.downloadUrl)}" target="_blank" rel="noopener"
-                                           class="px-2.5 py-1.5 border-l border-gray-200 hover:bg-indigo-600 hover:text-white text-gray-600 transition flex items-center gap-1"
-                                           title="${escapeHtml(t('downloadApkg'))}">
-                                            <i class="fa-solid fa-download text-[10px]"></i>
-                                            <span class="opacity-70 text-[10px]">${formatBytes(f.sizeBytes)}</span>
                                         </a>
-                                    </div>
-                                `;
-                                }).join('')}
+                                    `;
+                                    }).join('')}
+                                </div>
+                            </div>
+                            <div class="space-y-1.5">
+                                <div class="text-[11px] font-semibold text-gray-500 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-download"></i>
+                                    <span>${escapeHtml(t('downloadApkg'))}</span>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    ${filteredFiles.map(f => `
+                                        <a href="${escapeHtml(f.downloadUrl)}" target="_blank" rel="noopener"
+                                           class="px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-indigo-600 hover:text-white text-gray-700 text-xs font-semibold transition flex items-center gap-1.5">
+                                            <i class="fa-solid fa-download text-[10px]"></i>
+                                            <span>${escapeHtml(f.lang)}</span>
+                                            <span class="opacity-60 text-[10px]">${formatBytes(f.sizeBytes)}</span>
+                                        </a>
+                                    `).join('')}
+                                </div>
                             </div>
                         </div>
                     </div>
