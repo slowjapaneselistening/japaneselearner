@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Sat, 05 Dec 2026 23:40:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:47:40 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Japan Airport, Shinkansen &amp; Train Station Travel | Real Japanese Conversations (JLPT N5-N4)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/0V7ws_Bd7I8.html</link>
+      <guid isPermaLink="false">sjl-0V7ws_Bd7I8</guid>
+      <pubDate>Sun, 06 Dec 2026 19:46:37 +0000</pubDate>
+      <description>Master practical Japanese through natural travel dialogues! 🇯🇵 This video covers essential winter travel conversations at Haneda Airport, Tokyo Station, and Shin-Osaka—suitable for beginner to intermediate learners (JLPT N5-N4). 💬 Thank you for watching! If this lesson helped you, please leave a com
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=0V7ws_Bd7I8
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/0V7ws_Bd7I8.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v207.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Japan Airport, Shinkansen &amp; Train Station Travel | Real Japanese Conversations (JLPT N5-N4)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master practical Japanese through natural travel dialogues! 🇯🇵 This video covers essential winter travel conversations at Haneda Airport, Tokyo Station, and Shin-Osaka—suitable for beginner to intermediate learners (JLPT N5-N4). 💬 Thank you for watching! If this lesson helped you, please leave a com
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=0V7ws_Bd7I8
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/0V7ws_Bd7I8.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v207.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>56:42</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/0V7ws_Bd7I8.mp3" length="54428045" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Japanese Home Rules, 100-Yen Shop &amp; Bakery Help | Real Japanese Conversations (JLPT N5-N4)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/gMSdbdBUebM.html</link>
