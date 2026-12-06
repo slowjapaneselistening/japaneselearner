@@ -466,5 +466,18 @@
     "mp3_bytes": 54428045,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/0V7ws_Bd7I8.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v207.0.0"
+  },
+  {
+    "id": "BQaztUBcTjk",
+    "video_id": "BQaztUBcTjk",
+    "title": "Japanese Supermarket, Konbini & Drugstore Shopping | Real Japanese Conversations (JLPT N5-N4)",
+    "summary": "Master practical Japanese through natural everyday shopping dialogues! 🇯🇵 Follow a 1-hour winter shopping mission across a Japanese supermarket, convenience store (konbini), drugstore, and cake shop—suitable for beginner to intermediate learners (JLPT N5-N4).",
+    "category": "dialogue",
+    "published_iso": "2026-12-06T19:49:01.905999+00:00",
+    "pub_date_rfc2822": "Sun, 06 Dec 2026 19:49:01 +0000",
+    "duration_sec": 3668,
+    "mp3_bytes": 58688303,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/BQaztUBcTjk.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v208.0.0"
   }
 ]
