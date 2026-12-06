@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Sun, 06 Dec 2026 19:47:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:50:13 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Japanese Supermarket, Konbini &amp; Drugstore Shopping | Real Japanese Conversations (JLPT N5-N4)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/BQaztUBcTjk.html</link>
+      <guid isPermaLink="false">sjl-BQaztUBcTjk</guid>
+      <pubDate>Sun, 06 Dec 2026 19:49:01 +0000</pubDate>
+      <description>Master practical Japanese through natural everyday shopping dialogues! 🇯🇵 Follow a 1-hour winter shopping mission across a Japanese supermarket, convenience store (konbini), drugstore, and cake shop—suitable for beginner to intermediate learners (JLPT N5-N4).
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=BQaztUBcTjk
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/BQaztUBcTjk.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v208.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Japanese Supermarket, Konbini &amp; Drugstore Shopping | Real Japanese Conversations (JLPT N5-N4)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master practical Japanese through natural everyday shopping dialogues! 🇯🇵 Follow a 1-hour winter shopping mission across a Japanese supermarket, convenience store (konbini), drugstore, and cake shop—suitable for beginner to intermediate learners (JLPT N5-N4).
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=BQaztUBcTjk
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/BQaztUBcTjk.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v208.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>01:01:08</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/BQaztUBcTjk.mp3" length="58688303" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Japan Airport, Shinkansen &amp; Train Station Travel | Real Japanese Conversations (JLPT N5-N4)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/0V7ws_Bd7I8.html</link>
