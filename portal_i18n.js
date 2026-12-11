@@ -1293,5 +1293,223 @@ window.PORTAL_I18N = {
         "joinBtn": "Zobacz członkostwo YouTube",
         "closeBtn": "Zamknij"
     }
+},
+    extra: {
+    "ja": {
+        "freePdfBtn": "無料PDF",
+        "freeStudyBtn": "無料学習ページ",
+        "freeSiteBtn": "無料学習サイト一覧",
+        "freeSectionTitle": "無料PDF ＆ 無料学習ページ",
+        "freeSectionSub": "GitHubの無料PDFダウンロードと無料学習ページをここからすぐ開けます。",
+        "spotlightTitle": "選択中の動画",
+        "searchPhUrl": "タイトル・動画ID・YouTube URLで検索..."
+    },
+    "en": {
+        "freePdfBtn": "Free PDF",
+        "freeStudyBtn": "Free Study Page",
+        "freeSiteBtn": "All Free Study Pages",
+        "freeSectionTitle": "Free PDF & Free Study Pages",
+        "freeSectionSub": "Download free GitHub PDFs and open free study pages directly here.",
+        "spotlightTitle": "Selected Video",
+        "searchPhUrl": "Search title, video ID, or paste YouTube URL..."
+    },
+    "zh-Hant": {
+        "freePdfBtn": "免費 PDF",
+        "freeStudyBtn": "免費學習頁",
+        "freeSiteBtn": "所有免費學習頁",
+        "freeSectionTitle": "免費 PDF 與免費學習頁",
+        "freeSectionSub": "直接在此下載 GitHub 免費 PDF 並開啟免費學習頁面。",
+        "spotlightTitle": "已選擇的影片",
+        "searchPhUrl": "搜尋標題、影片 ID 或貼上 YouTube 網址..."
+    },
+    "zh-Hans": {
+        "freePdfBtn": "免费 PDF",
+        "freeStudyBtn": "免费学习页",
+        "freeSiteBtn": "所有免费学习页",
+        "freeSectionTitle": "免费 PDF 与免费学习页",
+        "freeSectionSub": "直接在此下载 GitHub 免费 PDF 并打开免费学习页面。",
+        "spotlightTitle": "当前选择的视频",
+        "searchPhUrl": "搜索标题、视频 ID 或粘贴 YouTube 链接..."
+    },
+    "ko": {
+        "freePdfBtn": "무료 PDF",
+        "freeStudyBtn": "무료 학습 페이지",
+        "freeSiteBtn": "무료 학습 사이트 전체",
+        "freeSectionTitle": "무료 PDF & 무료 학습 페이지",
+        "freeSectionSub": "GitHub 무료 PDF 다운로드와 무료 학습 페이지를 이곳에서 바로 열 수 있습니다.",
+        "spotlightTitle": "선택한 영상",
+        "searchPhUrl": "제목, 영상 ID 또는 YouTube URL 붙여넣기..."
+    },
+    "id": {
+        "freePdfBtn": "PDF Gratis",
+        "freeStudyBtn": "Halaman Belajar Gratis",
+        "freeSiteBtn": "Semua Halaman Gratis",
+        "freeSectionTitle": "PDF Gratis & Halaman Belajar Gratis",
+        "freeSectionSub": "Unduh PDF gratis GitHub dan buka halaman belajar gratis langsung di sini.",
+        "spotlightTitle": "Video Dipilih",
+        "searchPhUrl": "Cari judul, ID video, atau tempel URL YouTube..."
+    },
+    "vi": {
+        "freePdfBtn": "PDF miễn phí",
+        "freeStudyBtn": "Trang học miễn phí",
+        "freeSiteBtn": "Tất cả trang học miễn phí",
+        "freeSectionTitle": "PDF miễn phí & Trang học miễn phí",
+        "freeSectionSub": "Tải PDF miễn phí trên GitHub và mở trang học miễn phí ngay tại đây.",
+        "spotlightTitle": "Video đang chọn",
+        "searchPhUrl": "Tìm tiêu đề, ID video hoặc dán URL YouTube..."
+    },
+    "th": {
+        "freePdfBtn": "PDF ฟรี",
+        "freeStudyBtn": "หน้าเรียนฟรี",
+        "freeSiteBtn": "หน้าเรียนฟรีทั้งหมด",
+        "freeSectionTitle": "PDF ฟรี และหน้าเรียนฟรี",
+        "freeSectionSub": "ดาวน์โหลด PDF ฟรีจาก GitHub และเปิดหน้าเรียนฟรีได้ทันทีที่นี่",
+        "spotlightTitle": "วิดีโอที่เลือก",
+        "searchPhUrl": "ค้นหาชื่อเรื่อง ID วิดีโอ หรือวางลิงก์ YouTube..."
+    },
+    "es": {
+        "freePdfBtn": "PDF gratis",
+        "freeStudyBtn": "Página de estudio gratis",
+        "freeSiteBtn": "Todas las páginas gratis",
+        "freeSectionTitle": "PDF gratis y páginas de estudio gratis",
+        "freeSectionSub": "Descarga los PDF gratuitos de GitHub y abre las páginas de estudio gratis aquí.",
+        "spotlightTitle": "Video seleccionado",
+        "searchPhUrl": "Buscar título, ID o pegar URL de YouTube..."
+    },
+    "pt": {
+        "freePdfBtn": "PDF grátis",
+        "freeStudyBtn": "Página de estudo grátis",
+        "freeSiteBtn": "Todas as páginas grátis",
+        "freeSectionTitle": "PDF grátis e páginas de estudo grátis",
+        "freeSectionSub": "Baixe os PDFs gratuitos do GitHub e abra as páginas de estudo grátis aqui.",
+        "spotlightTitle": "Vídeo selecionado",
+        "searchPhUrl": "Pesquisar título, ID ou colar URL do YouTube..."
+    },
+    "fr": {
+        "freePdfBtn": "PDF gratuit",
+        "freeStudyBtn": "Page d'étude gratuite",
+        "freeSiteBtn": "Toutes les pages gratuites",
+        "freeSectionTitle": "PDF gratuits & pages d'étude gratuites",
+        "freeSectionSub": "Téléchargez les PDF gratuits GitHub et ouvrez les pages d'étude gratuites ici.",
+        "spotlightTitle": "Vidéo sélectionnée",
+        "searchPhUrl": "Rechercher titre, ID ou coller une URL YouTube..."
+    },
+    "km": {
+        "freePdfBtn": "PDF ឥតគិតថ្លៃ",
+        "freeStudyBtn": "ទំព័រសិក្សាឥតគិតថ្លៃ",
+        "freeSiteBtn": "ទំព័រសិក្សាឥតគិតថ្លៃទាំងអស់",
+        "freeSectionTitle": "PDF ឥតគិតថ្លៃ និងទំព័រសិក្សាឥតគិតថ្លៃ",
+        "freeSectionSub": "ទាញយក PDF ឥតគិតថ្លៃពី GitHub និងបើកទំព័រសិក្សាឥតគិតថ្លៃនៅទីនេះ។",
+        "spotlightTitle": "វីដេអូដែលបានជ្រើស",
+        "searchPhUrl": "ស្វែងរកចំណងជើង លេខសម្គាល់ ឬបិទភ្ជាប់ URL YouTube..."
+    },
+    "my": {
+        "freePdfBtn": "အခမဲ့ PDF",
+        "freeStudyBtn": "အခမဲ့လေ့လာရန်စာမျက်နှာ",
+        "freeSiteBtn": "အခမဲ့လေ့လာရန်စာမျက်နှာအားလုံး",
+        "freeSectionTitle": "အခမဲ့ PDF နှင့် အခမဲ့လေ့လာရန်စာမျက်နှာများ",
+        "freeSectionSub": "GitHub အခမဲ့ PDF များကို ဒေါင်းလုဒ်လုပ်ပြီး အခမဲ့လေ့လာရန်စာမျက်နှာကို ဤနေရာတွင် တိုက်ရိုက်ဖွင့်နိုင်ပါသည်။",
+        "spotlightTitle": "ရွေးချယ်ထားသော ဗီဒီယို",
+        "searchPhUrl": "ခေါင်းစဉ်၊ ဗီဒီယို ID သို့မဟုတ် YouTube URL ဖြင့်ရှာပါ..."
+    },
+    "ne": {
+        "freePdfBtn": "निःशुल्क PDF",
+        "freeStudyBtn": "निःशुल्क अध्ययन पृष्ठ",
+        "freeSiteBtn": "सबै निःशुल्क अध्ययन पृष्ठहरू",
+        "freeSectionTitle": "निःशुल्क PDF र निःशुल्क अध्ययन पृष्ठहरू",
+        "freeSectionSub": "यहाँबाट सिधै GitHub निःशुल्क PDF डाउनलोड गर्नुहोस् र निःशुल्क अध्ययन पृष्ठ खोल्नुहोस्।",
+        "spotlightTitle": "छानिएको भिडियो",
+        "searchPhUrl": "शीर्षक, भिडियो ID वा YouTube URL टाँसेर खोज्नुहोस्..."
+    },
+    "bn": {
+        "freePdfBtn": "ফ্রি PDF",
+        "freeStudyBtn": "ফ্রি স্টাডি পেজ",
+        "freeSiteBtn": "সব ফ্রি স্টাডি পেজ",
+        "freeSectionTitle": "ফ্রি PDF এবং ফ্রি স্টাডি পেজ",
+        "freeSectionSub": "এখান থেকে সরাসরি GitHub ফ্রি PDF ডাউনলোড করুন এবং ফ্রি স্টাডি পেজ খুলুন।",
+        "spotlightTitle": "নির্বাচিত ভিডিও",
+        "searchPhUrl": "শিরোনাম, ভিডিও ID বা YouTube URL পেস্ট করে খুঁজুন..."
+    },
+    "si": {
+        "freePdfBtn": "නොමිලේ PDF",
+        "freeStudyBtn": "නොමිලේ අධ්‍යයන පිටුව",
+        "freeSiteBtn": "සියලුම නොමිලේ පිටු",
+        "freeSectionTitle": "නොමිලේ PDF සහ නොමිලේ අධ්‍යයන පිටු",
+        "freeSectionSub": "මෙතැනින් සෘජුවම GitHub නොමිලේ PDF බාගත කර නොමිලේ අධ්‍යයන පිටු විවෘත කරන්න.",
+        "spotlightTitle": "තෝරාගත් වීඩියෝව",
+        "searchPhUrl": "මාතෘකාව, වීඩියෝ ID හෝ YouTube URL අලවා සොයන්න..."
+    },
+    "hi": {
+        "freePdfBtn": "फ्री PDF",
+        "freeStudyBtn": "फ्री स्टडी पेज",
+        "freeSiteBtn": "सभी फ्री स्टडी पेज",
+        "freeSectionTitle": "फ्री PDF और फ्री स्टडी पेज",
+        "freeSectionSub": "यहाँ से सीधे GitHub फ्री PDF डाउनलोड करें और फ्री स्टडी पेज खोलें।",
+        "spotlightTitle": "चयनित वीडियो",
+        "searchPhUrl": "शीर्षक, वीडियो ID या YouTube URL पेस्ट करके खोजें..."
+    },
+    "ta": {
+        "freePdfBtn": "இலவச PDF",
+        "freeStudyBtn": "இலவச படிப்புப் பக்கம்",
+        "freeSiteBtn": "அனைத்து இலவச பக்கங்கள்",
+        "freeSectionTitle": "இலவச PDF & இலவச படிப்புப் பக்கங்கள்",
+        "freeSectionSub": "இங்கிருந்து நேரடியாக GitHub இலவச PDF பதிவிறக்கி இலவச படிப்புப் பக்கத்தைத் திறக்கவும்.",
+        "spotlightTitle": "தேர்ந்தெடுக்கப்பட்ட வீடியோ",
+        "searchPhUrl": "தலைப்பு, வீடியோ ID அல்லது YouTube URL ஒட்டித் தேடுங்கள்..."
+    },
+    "ar": {
+        "freePdfBtn": "PDF مجاني",
+        "freeStudyBtn": "صفحة الدراسة المجانية",
+        "freeSiteBtn": "كل صفحات الدراسة المجانية",
+        "freeSectionTitle": "ملفات PDF وصفحات الدراسة المجانية",
+        "freeSectionSub": "حمّل ملفات PDF المجانية من GitHub وافتح صفحات الدراسة المجانية مباشرة هنا.",
+        "spotlightTitle": "الفيديو المحدد",
+        "searchPhUrl": "ابحث بالعنوان أو معرف الفيديو أو الصق رابط YouTube..."
+    },
+    "ru": {
+        "freePdfBtn": "Бесплатный PDF",
+        "freeStudyBtn": "Бесплатная страница урока",
+        "freeSiteBtn": "Все бесплатные страницы",
+        "freeSectionTitle": "Бесплатные PDF и страницы уроков",
+        "freeSectionSub": "Скачивайте бесплатные PDF с GitHub и открывайте бесплатные страницы уроков прямо здесь.",
+        "spotlightTitle": "Выбранное видео",
+        "searchPhUrl": "Поиск по названию, ID видео или URL YouTube..."
+    },
+    "ms": {
+        "freePdfBtn": "PDF Percuma",
+        "freeStudyBtn": "Halaman Belajar Percuma",
+        "freeSiteBtn": "Semua Halaman Percuma",
+        "freeSectionTitle": "PDF Percuma & Halaman Belajar Percuma",
+        "freeSectionSub": "Muat turun PDF percuma GitHub dan buka halaman belajar percuma terus di sini.",
+        "spotlightTitle": "Video Dipilih",
+        "searchPhUrl": "Cari tajuk, ID video, atau tampal URL YouTube..."
+    },
+    "de": {
+        "freePdfBtn": "Gratis-PDF",
+        "freeStudyBtn": "Gratis-Lernseite",
+        "freeSiteBtn": "Alle Gratis-Lernseiten",
+        "freeSectionTitle": "Gratis-PDFs & Gratis-Lernseiten",
+        "freeSectionSub": "Lade kostenlose GitHub-PDFs herunter und öffne kostenlose Lernseiten direkt hier.",
+        "spotlightTitle": "Ausgewähltes Video",
+        "searchPhUrl": "Titel, Video-ID suchen oder YouTube-URL einfügen..."
+    },
+    "it": {
+        "freePdfBtn": "PDF gratuito",
+        "freeStudyBtn": "Pagina studio gratuita",
+        "freeSiteBtn": "Tutte le pagine gratuite",
+        "freeSectionTitle": "PDF gratuiti e pagine studio gratuite",
+        "freeSectionSub": "Scarica i PDF gratuiti da GitHub e apri le pagine di studio gratuite direttamente qui.",
+        "spotlightTitle": "Video selezionato",
+        "searchPhUrl": "Cerca titolo, ID video o incolla URL YouTube..."
+    },
+    "pl": {
+        "freePdfBtn": "Darmowy PDF",
+        "freeStudyBtn": "Darmowa strona nauki",
+        "freeSiteBtn": "Wszystkie darmowe strony",
+        "freeSectionTitle": "Darmowe PDF-y i strony nauki",
+        "freeSectionSub": "Pobieraj darmowe pliki PDF z GitHub i otwieraj darmowe strony nauki bezpośrednio tutaj.",
+        "spotlightTitle": "Wybrane wideo",
+        "searchPhUrl": "Szukaj tytułu, ID wideo lub wklej URL YouTube..."
+    }
 }
 };
