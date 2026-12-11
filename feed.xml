@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Fri, 11 Dec 2026 15:06:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:27:27 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Listen &amp; Learn: Minna no Nihongo Lessons 1-25 Grammar in Order | Mystery Story (JLPT N5)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/yNzERFYVQfI.html</link>
+      <guid isPermaLink="false">sjl-yNzERFYVQfI</guid>
+      <pubDate>Fri, 11 Dec 2026 19:25:54 +0000</pubDate>
+      <description>Master all 25 lessons of Minna no Nihongo (JLPT N5) grammar in exact order through one fun, continuous detective mystery story! 🇯🇵🐱 Each episode introduces the core grammar points from Lesson 1 to Lesson 25 step by step in slow, clear Japanese.
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=yNzERFYVQfI
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/yNzERFYVQfI.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v214.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Listen &amp; Learn: Minna no Nihongo Lessons 1-25 Grammar in Order | Mystery Story (JLPT N5)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master all 25 lessons of Minna no Nihongo (JLPT N5) grammar in exact order through one fun, continuous detective mystery story! 🇯🇵🐱 Each episode introduces the core grammar points from Lesson 1 to Lesson 25 step by step in slow, clear Japanese.
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=yNzERFYVQfI
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/yNzERFYVQfI.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v214.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>01:13:00</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/yNzERFYVQfI.mp3" length="70081035" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Listen &amp; Learn: Unspoken Japanese Rules &amp; Izakaya Etiquette | Slow Japanese (JLPT N5-N4)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/U9xQEeopaDo.html</link>
