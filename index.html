@@ -132,19 +132,23 @@
                     </div>
                 </div>
 
-                <!-- ナビゲーションタブ（4タブ：MP3 / Anki / WebApp / PDF Script） -->
+                <!-- ナビゲーションタブ（4タブ：WebApp / MP3 / Anki / PDF Script 全プラン共通表示） -->
                 <nav class="flex items-center gap-1 sm:gap-1.5 order-3 sm:order-2 w-full sm:w-auto pb-0.5 sm:pb-0 overflow-x-auto">
+                    <button id="tab-btn-webapp" data-tab="webapp" class="nav-tab-btn flex-1 sm:flex-initial justify-center px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-sm font-semibold transition flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
+                        <i class="fa-solid fa-book-open"></i> <span id="nav-label-webapp" class="truncate">Web App</span>
+                        <i id="tab-lock-webapp" class="fa-solid fa-lock text-[10px] opacity-70 hidden"></i>
+                    </button>
                     <button id="tab-btn-mp3" data-tab="mp3" class="nav-tab-btn flex-1 sm:flex-initial justify-center px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-sm font-semibold transition flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
                         <i class="fa-solid fa-music"></i> <span id="nav-label-mp3" class="truncate">MP3 Audio</span>
+                        <i id="tab-lock-mp3" class="fa-solid fa-lock text-[10px] opacity-70 hidden"></i>
                     </button>
-                    <button id="tab-btn-anki" data-tab="anki" class="nav-tab-btn hidden flex-1 sm:flex-initial justify-center px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-sm font-semibold transition flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
+                    <button id="tab-btn-anki" data-tab="anki" class="nav-tab-btn flex-1 sm:flex-initial justify-center px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-sm font-semibold transition flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
                         <i class="fa-solid fa-layer-group"></i> <span id="nav-label-anki" class="truncate">Anki Decks</span>
-                    </button>
-                    <button id="tab-btn-webapp" data-tab="webapp" class="nav-tab-btn hidden flex-1 sm:flex-initial justify-center px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-sm font-semibold transition flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
-                        <i class="fa-solid fa-book-open"></i> <span id="nav-label-webapp" class="truncate">Web App</span>
+                        <i id="tab-lock-anki" class="fa-solid fa-lock text-[10px] opacity-70 hidden"></i>
                     </button>
                     <button id="tab-btn-pdf" data-tab="pdf" class="nav-tab-btn flex-1 sm:flex-initial justify-center px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-sm font-semibold transition flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
                         <i class="fa-solid fa-file-pdf"></i> <span id="nav-label-pdf" class="truncate">PDF Script</span>
+                        <i id="tab-lock-pdf" class="fa-solid fa-lock text-[10px] opacity-70 hidden"></i>
                     </button>
                 </nav>
 
@@ -427,13 +431,50 @@
         </section>
     </div>
 
-    <script src="portal_i18n.js?v=20261205"></script>
+    <!-- ========================================================= -->
+    <!-- ★ レベル制限・アップグレード案内モーダル -->
+    <!-- ========================================================= -->
+    <div id="upgrade-lock-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/55 backdrop-blur-[2px]" onclick="if (event.target === this) closeUpgradeModal()">
+        <div class="bg-white rounded-3xl shadow-2xl border border-gray-100 max-w-md w-full p-6 sm:p-7 space-y-5 text-center relative">
+            <button type="button" onclick="closeUpgradeModal()" aria-label="Close"
+                class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-500 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-sm"></i>
+            </button>
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center shadow-sm">
+                <i class="fa-solid fa-lock text-2xl"></i>
+            </div>
+            <div class="space-y-2">
+                <span id="upgrade-modal-badge" class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-800">Level 3+</span>
+                <h3 id="upgrade-modal-title" class="text-lg sm:text-xl font-bold text-gray-900">Available from Level 3</h3>
+                <p id="upgrade-modal-desc" class="text-sm text-gray-600 leading-relaxed"></p>
+            </div>
+            <div class="flex flex-col gap-2.5 pt-1">
+                <a id="upgrade-modal-join-link" href="https://www.youtube.com/@SlowJapaneseKaiwa/join" target="_blank" rel="noopener"
+                   class="w-full py-3 px-4 rounded-xl bg-red-600 hover:bg-red-700 text-white text-sm font-bold shadow-sm transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-youtube text-base"></i>
+                    <span id="upgrade-modal-join-text">View YouTube Membership</span>
+                </a>
+                <button type="button" onclick="closeUpgradeModal()" id="upgrade-modal-close-btn"
+                    class="w-full py-2.5 px-4 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 text-sm font-semibold transition">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="portal_i18n.js?v=20261211"></script>
     <script>
         // =========================================================
         // ★ GAS 中継エンドポイント設定
         // =========================================================
         const GAS_API_URL = 'https://script.google.com/macros/s/AKfycbxt3LWh7I0ySW6w5wY41ZVE2X1YoIjFDA5RyCNtXGUfPvSDu7464sj3ZJNJcUIc0SAeGA/exec';
         const GOOGLE_DRIVE_API_KEY = 'AIzaSyBkYiBemEAHLSiOgkbswFjpBycXcCaxzpY';
+        const YOUTUBE_MEMBERSHIP_URL = 'https://www.youtube.com/@SlowJapaneseKaiwa/join';
+        const LEVEL_PLAN_NAMES = {
+            1: 'Channel Supporter',
+            2: 'Kotoba Club',
+            3: 'Sensei Circle'
+        };
         const STORAGE_KEY_NAME = 'sjl_member_passkey';
         const STORAGE_WEBAPP_FAVS = 'sjl_webapp_favs';
         const STORAGE_WEBAPP_RECENT = 'sjl_webapp_recent';
@@ -1104,6 +1145,56 @@
             return (UI_TEXT[lang] && UI_TEXT[lang][key]) || UI_TEXT.en[key] || key;
         }
 
+        function tLock(key, vars = {}) {
+            const lang = portalState.uiLang || 'en';
+            const lockDict = (window.PORTAL_I18N && window.PORTAL_I18N.lock) || {};
+            const fallback = {
+                badge: 'Level {level}+',
+                freeBadge: 'FREE',
+                title: 'Available from Level {level}',
+                desc: 'This content is available for YouTube Membership Level {level} ({plan}) and above.',
+                joinBtn: 'View YouTube Membership',
+                closeBtn: 'Close'
+            };
+            let tpl = (lockDict[lang] && lockDict[lang][key]) || (lockDict.en && lockDict.en[key]) || fallback[key] || key;
+            Object.entries(vars).forEach(([k, v]) => {
+                tpl = tpl.replace(new RegExp(`\\{${k}\\}`, 'g'), String(v));
+            });
+            return tpl;
+        }
+
+        let currentModalRequiredLevel = 3;
+
+        function openUpgradeModal(requiredLevel) {
+            const level = Number(requiredLevel) || 3;
+            currentModalRequiredLevel = level;
+            const planName = LEVEL_PLAN_NAMES[level] || `Level ${level}`;
+            const modal = document.getElementById('upgrade-lock-modal');
+            if (!modal) return;
+            const badgeEl = document.getElementById('upgrade-modal-badge');
+            const titleEl = document.getElementById('upgrade-modal-title');
+            const descEl = document.getElementById('upgrade-modal-desc');
+            const joinLinkEl = document.getElementById('upgrade-modal-join-link');
+            const joinTextEl = document.getElementById('upgrade-modal-join-text');
+            const closeBtnEl = document.getElementById('upgrade-modal-close-btn');
+            if (badgeEl) badgeEl.textContent = tLock('badge', { level });
+            if (titleEl) titleEl.textContent = tLock('title', { level, plan: planName });
+            if (descEl) descEl.textContent = tLock('desc', { level, plan: planName });
+            if (joinLinkEl) joinLinkEl.href = YOUTUBE_MEMBERSHIP_URL;
+            if (joinTextEl) joinTextEl.textContent = tLock('joinBtn', { level, plan: planName });
+            if (closeBtnEl) closeBtnEl.textContent = tLock('closeBtn');
+            modal.classList.remove('hidden');
+        }
+
+        function closeUpgradeModal() {
+            const modal = document.getElementById('upgrade-lock-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeUpgradeModal();
+        });
+
         function applyUiLanguage(langCode) {
             const valid = UI_TEXT[langCode] ? langCode : 'en';
             portalState.uiLang = valid;
@@ -1147,10 +1238,16 @@
             const pdfAllOpt = document.querySelector('#pdf-lang-filter option[value="ALL"]');
             if (pdfAllOpt) pdfAllOpt.textContent = t('allLangs');
 
+            const modal = document.getElementById('upgrade-lock-modal');
+            if (modal && !modal.classList.contains('hidden')) {
+                openUpgradeModal(currentModalRequiredLevel);
+            }
+
             if (portalState.catalog) {
-                if (portalState.tier !== 'tier0') renderMp3List();
+                renderMp3List();
                 renderPdfList();
-                if (portalState.tier === 'tier3' || portalState.tier === 'trial') renderAnkiList();
+                renderAnkiList();
+                renderWebAppGallery();
                 if (portalState.currentVideoId) renderWebAppCrossLinks(portalState.currentVideoId);
             }
         }
@@ -1160,7 +1257,7 @@
             passkey: '',
             tier: null,
             catalog: null,
-            activeTab: 'mp3',
+            activeTab: 'webapp',
             currentVideoId: '',
             currentMp3StreamUrl: '',
             lessonDetailCache: {},
@@ -1348,51 +1445,50 @@
             const hasMp3 = (data.tier !== 'tier0');
             const hasWebapp = (data.tier === 'tier2' || data.tier === 'tier3' || isTrial);
             const hasAnki = (data.tier === 'tier3' || isTrial);
+            const hasPdf = !isTrial;
             const badge = document.getElementById('plan-badge');
             if (isTrial) {
                 badge.textContent = 'FREE TRIAL';
                 badge.className = 'inline-block text-[10px] sm:text-[11px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700';
             } else if (data.tier === 'tier3') {
-                badge.textContent = 'MASTER PLAN (All Perks)';
+                badge.textContent = 'LEVEL 3 · Sensei Circle';
                 badge.className = 'inline-block text-[10px] sm:text-[11px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700';
             } else if (data.tier === 'tier2') {
                 badge.textContent = 'PLUS PLAN (MP3 + WebApp + PDF)';
                 badge.className = 'inline-block text-[10px] sm:text-[11px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-full bg-purple-100 text-purple-700';
             } else if (data.tier === 'tier0') {
-                badge.textContent = 'LEVEL 1 (23-Lang PDF)';
+                badge.textContent = 'LEVEL 1 · Channel Supporter';
                 badge.className = 'inline-block text-[10px] sm:text-[11px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-full bg-rose-100 text-rose-700';
             } else {
-                badge.textContent = 'LISTENER PLAN (MP3 + PDF)';
+                badge.textContent = 'LEVEL 2 · Kotoba Club';
                 badge.className = 'inline-block text-[10px] sm:text-[11px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-full bg-blue-100 text-blue-700';
             }
 
-            const mp3TabBtn = document.getElementById('tab-btn-mp3');
-            if (mp3TabBtn) mp3TabBtn.classList.toggle('hidden', !hasMp3);
-            document.getElementById('tab-btn-anki').classList.toggle('hidden', !hasAnki);
-            document.getElementById('tab-btn-webapp').classList.toggle('hidden', !hasWebapp);
+            // 全プランで4タブすべて表示し、権限がないタブには鍵アイコンを表示
+            ['webapp', 'mp3', 'anki', 'pdf'].forEach(tab => {
+                const btn = document.getElementById(`tab-btn-${tab}`);
+                if (btn) btn.classList.remove('hidden');
+            });
+            const lockMp3El = document.getElementById('tab-lock-mp3');
+            const lockAnkiEl = document.getElementById('tab-lock-anki');
+            const lockWebappEl = document.getElementById('tab-lock-webapp');
+            const lockPdfEl = document.getElementById('tab-lock-pdf');
+            if (lockMp3El) lockMp3El.classList.toggle('hidden', hasMp3);
+            if (lockAnkiEl) lockAnkiEl.classList.toggle('hidden', hasAnki);
+            if (lockWebappEl) lockWebappEl.classList.toggle('hidden', hasWebapp);
+            if (lockPdfEl) lockPdfEl.classList.toggle('hidden', hasPdf);
 
-            if (hasMp3) {
-                populateMediaLangFilter('mp3-lang-filter', data.mp3 || []);
-                renderMp3List();
-            }
+            populateMediaLangFilter('mp3-lang-filter', data.mp3 || []);
+            renderMp3List();
             populateMediaLangFilter('pdf-lang-filter', data.pdf || [], true);
             renderPdfList();
-            if (hasAnki) {
-                populateMediaLangFilter('anki-lang-filter', data.anki || []);
-                renderAnkiList();
-            }
-            if (hasWebapp) {
-                renderLessonSelector();
-                renderWebAppGallery();
-            }
+            populateMediaLangFilter('anki-lang-filter', data.anki || []);
+            renderAnkiList();
+            renderLessonSelector();
+            renderWebAppGallery();
 
-            if (!hasMp3) {
-                switchTab('pdf');
-            } else if ((portalState.activeTab === 'anki' && !hasAnki) || (portalState.activeTab === 'webapp' && !hasWebapp)) {
-                switchTab('mp3');
-            } else {
-                switchTab(portalState.activeTab);
-            }
+            // ログイン直後は全プラン共通で Web App タブを表示
+            switchTab(forceRefresh ? (portalState.activeTab || 'webapp') : 'webapp');
             checkUnreleasedVideos(data);
         }
 
@@ -1408,13 +1504,11 @@
             const scheduleRerender = () => {
                 if (rerenderTimer) clearTimeout(rerenderTimer);
                 rerenderTimer = setTimeout(() => {
-                    if (portalState.tier !== 'tier0') renderMp3List();
+                    renderMp3List();
                     renderPdfList();
-                    if (portalState.tier === 'tier3' || portalState.tier === 'trial') renderAnkiList();
-                    if (portalState.tier === 'tier2' || portalState.tier === 'tier3' || portalState.tier === 'trial') {
-                        renderLessonSelector();
-                        renderWebAppGallery();
-                    }
+                    renderAnkiList();
+                    renderLessonSelector();
+                    renderWebAppGallery();
                 }, 120);
             };
 
@@ -1435,14 +1529,8 @@
         }
 
         function switchTab(tabName) {
-            const hasMp3 = (portalState.tier !== 'tier0');
-            const hasWebapp = (portalState.tier === 'tier2' || portalState.tier === 'tier3' || portalState.tier === 'trial');
-            const hasAnki = (portalState.tier === 'tier3' || portalState.tier === 'trial');
-            if (!hasMp3 && tabName !== 'pdf') {
-                tabName = 'pdf';
-            } else if ((tabName === 'anki' && !hasAnki) || (tabName === 'webapp' && !hasWebapp)) {
-                tabName = 'mp3';
-            }
+            const validTabs = ['webapp', 'mp3', 'anki', 'pdf'];
+            if (!validTabs.includes(tabName)) tabName = 'webapp';
             portalState.activeTab = tabName;
 
             document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
@@ -1484,9 +1572,13 @@
             }
 
             if (tabName === 'mp3') {
+                const item = findCatalogItemByVideoId(portalState.catalog?.mp3, videoId);
+                if (item && item.locked) {
+                    openUpgradeModal(item.requiredLevel || 2);
+                    return;
+                }
                 document.getElementById('mp3-search').value = '';
                 document.getElementById('mp3-lang-filter').value = 'ALL';
-                const item = findCatalogItemByVideoId(portalState.catalog?.mp3, videoId);
                 if (item) {
                     portalState.expandedMp3.add(getCatalogCardKey(item));
                 }
@@ -1500,9 +1592,13 @@
             }
 
             if (tabName === 'anki') {
+                const item = findCatalogItemByVideoId(portalState.catalog?.anki, videoId);
+                if (item && item.locked) {
+                    openUpgradeModal(item.requiredLevel || 3);
+                    return;
+                }
                 document.getElementById('anki-search').value = '';
                 document.getElementById('anki-lang-filter').value = 'ALL';
-                const item = findCatalogItemByVideoId(portalState.catalog?.anki, videoId);
                 if (item) {
                     portalState.expandedAnki.add(getCatalogCardKey(item));
                 }
@@ -1516,10 +1612,14 @@
             }
 
             if (tabName === 'pdf') {
+                const item = findCatalogItemByVideoId(portalState.catalog?.pdf, videoId);
+                if (item && item.locked) {
+                    openUpgradeModal(item.requiredLevel || 1);
+                    return;
+                }
                 document.getElementById('pdf-search').value = '';
                 const pdfLangEl = document.getElementById('pdf-lang-filter');
                 if (pdfLangEl) pdfLangEl.value = 'ALL';
-                const item = findCatalogItemByVideoId(portalState.catalog?.pdf, videoId);
                 const noticeBox = document.getElementById('pdf-target-notice');
                 const noticeText = document.getElementById('pdf-target-notice-text');
                 const noticeActions = document.getElementById('pdf-target-notice-actions');
@@ -1551,26 +1651,27 @@
 
         function buildCrossNavButtonsHtml(videoId, currentTab) {
             if (!videoId) return '';
-            const hasMp3 = (portalState.tier !== 'tier0');
-            const hasWebapp = (portalState.tier === 'tier2' || portalState.tier === 'tier3' || portalState.tier === 'trial');
-            const hasAnki = (portalState.tier === 'tier3' || portalState.tier === 'trial');
-
-            const hasWebappLesson = hasWebapp && (portalState.catalog?.lessons || []).some(ls => ls.videoId === videoId);
-            const hasMp3Item = hasMp3 && (portalState.catalog?.mp3 || []).some(it => it.videoId === videoId);
-            const hasAnkiItem = hasAnki && (portalState.catalog?.anki || []).some(it => it.videoId === videoId);
+            const webappLesson = findCatalogItemByVideoId(portalState.catalog?.lessons, videoId);
+            const mp3Item = findCatalogItemByVideoId(portalState.catalog?.mp3, videoId);
+            const ankiItem = findCatalogItemByVideoId(portalState.catalog?.anki, videoId);
+            const pdfItem = findCatalogItemByVideoId(portalState.catalog?.pdf, videoId);
 
             const btns = [];
-            if (currentTab !== 'webapp' && hasWebappLesson) {
-                btns.push(`<button type="button" onclick="jumpToTabForVideo('webapp', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-book-open"></i><span>${escapeHtml(t('openWebapp'))}</span></button>`);
+            if (currentTab !== 'webapp' && webappLesson) {
+                const lockIco = webappLesson.locked ? `<i class="fa-solid fa-lock text-[10px] opacity-70"></i>` : '';
+                btns.push(`<button type="button" onclick="jumpToTabForVideo('webapp', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-book-open"></i><span>${escapeHtml(t('openWebapp'))}</span>${lockIco}</button>`);
             }
-            if (currentTab !== 'mp3' && hasMp3Item) {
-                btns.push(`<button type="button" onclick="jumpToTabForVideo('mp3', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-music"></i><span>${escapeHtml(t('jumpMp3'))}</span></button>`);
+            if (currentTab !== 'mp3' && mp3Item) {
+                const lockIco = mp3Item.locked ? `<i class="fa-solid fa-lock text-[10px] opacity-70"></i>` : '';
+                btns.push(`<button type="button" onclick="jumpToTabForVideo('mp3', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-music"></i><span>${escapeHtml(t('jumpMp3'))}</span>${lockIco}</button>`);
             }
-            if (currentTab !== 'anki' && hasAnkiItem) {
-                btns.push(`<button type="button" onclick="jumpToTabForVideo('anki', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-layer-group"></i><span>${escapeHtml(t('jumpAnki'))}</span></button>`);
+            if (currentTab !== 'anki' && ankiItem) {
+                const lockIco = ankiItem.locked ? `<i class="fa-solid fa-lock text-[10px] opacity-70"></i>` : '';
+                btns.push(`<button type="button" onclick="jumpToTabForVideo('anki', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-layer-group"></i><span>${escapeHtml(t('jumpAnki'))}</span>${lockIco}</button>`);
             }
             if (currentTab !== 'pdf') {
-                btns.push(`<button type="button" onclick="jumpToTabForVideo('pdf', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-file-pdf"></i><span>${escapeHtml(t('jumpPdf'))}</span></button>`);
+                const lockIco = (pdfItem && pdfItem.locked) ? `<i class="fa-solid fa-lock text-[10px] opacity-70"></i>` : '';
+                btns.push(`<button type="button" onclick="jumpToTabForVideo('pdf', '${escapeHtml(videoId)}')" class="px-2.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold transition flex items-center gap-1"><i class="fa-solid fa-file-pdf"></i><span>${escapeHtml(t('jumpPdf'))}</span>${lockIco}</button>`);
             }
             return btns.join('');
         }
@@ -1690,6 +1791,39 @@
             else renderPdfList();
         }
 
+        function buildLockedMediaCardHtml(it, cardAttr, defaultLevel, bundleLabel, bundleBadgeCls) {
+            const reqLevel = Number(it.requiredLevel) || defaultLevel;
+            const badgeText = tLock('badge', { level: reqLevel });
+            const isBundle = it.type === 'bundle';
+            const bundleTag = isBundle
+                ? `<span class="inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded-full ${bundleBadgeCls} opacity-75 shrink-0">${escapeHtml(bundleLabel)}${it.files ? ` (${it.files.length})` : ''}</span>`
+                : '';
+            return `
+                <div ${cardAttr} class="bg-gray-50/80 rounded-2xl border border-gray-200/80 shadow-sm overflow-hidden">
+                    <button type="button" onclick="openUpgradeModal(${reqLevel})"
+                        class="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-amber-50/50 transition group">
+                        <div class="min-w-0 flex flex-col items-start gap-1">
+                            <div class="flex items-center gap-1.5 flex-wrap">
+                                <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 shrink-0">
+                                    <i class="fa-solid fa-lock text-[9px]"></i>${escapeHtml(badgeText)}
+                                </span>
+                                ${bundleTag}
+                            </div>
+                            <span class="font-bold text-gray-600 group-hover:text-gray-900 text-sm sm:text-base break-words leading-snug transition">${escapeHtml(it.title || it.name)}</span>
+                        </div>
+                        <span class="w-8 h-8 rounded-full bg-amber-100/80 text-amber-700 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-lock text-xs"></i>
+                        </span>
+                    </button>
+                </div>
+            `;
+        }
+
+        function buildTrialSampleBadgeHtml(it) {
+            if (!it || !it.isTrialSample) return '';
+            return `<span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 shrink-0"><i class="fa-solid fa-sparkles text-[9px]"></i>${escapeHtml(tLock('freeBadge'))}</span>`;
+        }
+
         function renderMp3List() {
             const listEl = document.getElementById('mp3-list');
             const q = (document.getElementById('mp3-search').value || '').trim().toLowerCase();
@@ -1712,9 +1846,13 @@
 
             listEl.innerHTML = items.map((it, idx) => {
                 const cardKey = getCatalogCardKey(it, idx);
+                const cardAttr = it.videoId ? `data-video-card="mp3-${escapeHtml(it.videoId)}"` : '';
+                if (it.locked) {
+                    return buildLockedMediaCardHtml(it, cardAttr, 2, t('bundleMp3'), 'bg-emerald-100 text-emerald-700');
+                }
                 const isOpen = expanded.has(cardKey) || langFilter !== 'ALL' || q !== '';
                 const crossBtns = buildCrossNavButtonsHtml(it.videoId, 'mp3');
-                const cardAttr = it.videoId ? `data-video-card="mp3-${escapeHtml(it.videoId)}"` : '';
+                const trialBadge = buildTrialSampleBadgeHtml(it);
 
                 if (it.type === 'single') {
                     const fid = extractDriveFileId(it);
@@ -1724,7 +1862,8 @@
                         <div ${cardAttr} class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                             <button type="button" onclick="toggleMediaCard('mp3', '${escapeHtml(cardKey)}')"
                                 class="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-gray-50/80 transition">
-                                <div class="min-w-0">
+                                <div class="min-w-0 flex flex-col items-start gap-1">
+                                    ${trialBadge}
                                     <div class="font-bold text-gray-900 text-sm sm:text-base break-words leading-snug">${escapeHtml(it.title || it.name)}</div>
                                 </div>
                                 <i class="fa-solid ${isOpen ? 'fa-chevron-up' : 'fa-chevron-down'} text-xs text-gray-400 shrink-0"></i>
@@ -1752,7 +1891,10 @@
                         <button type="button" onclick="toggleMediaCard('mp3', '${escapeHtml(cardKey)}')"
                             class="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-gray-50/80 transition">
                             <div class="min-w-0 flex flex-col items-start gap-1">
-                                <span class="inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 shrink-0">${escapeHtml(t('bundleMp3'))}</span>
+                                <div class="flex items-center gap-1.5 flex-wrap">
+                                    ${trialBadge}
+                                    <span class="inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 shrink-0">${escapeHtml(t('bundleMp3'))}</span>
+                                </div>
                                 <span class="font-bold text-gray-900 text-sm sm:text-base break-words leading-snug">${escapeHtml(it.title || it.name)}</span>
                             </div>
                             <i class="fa-solid ${isOpen ? 'fa-chevron-up' : 'fa-chevron-down'} text-xs text-gray-400 shrink-0"></i>
@@ -1847,9 +1989,13 @@
 
             listEl.innerHTML = items.map((it, idx) => {
                 const cardKey = getCatalogCardKey(it, idx);
+                const cardAttr = it.videoId ? `data-video-card="anki-${escapeHtml(it.videoId)}"` : '';
+                if (it.locked) {
+                    return buildLockedMediaCardHtml(it, cardAttr, 3, t('bundleAnki'), 'bg-purple-100 text-purple-700');
+                }
                 const isOpen = expanded.has(cardKey) || langFilter !== 'ALL' || q !== '';
                 const crossBtns = buildCrossNavButtonsHtml(it.videoId, 'anki');
-                const cardAttr = it.videoId ? `data-video-card="anki-${escapeHtml(it.videoId)}"` : '';
+                const trialBadge = buildTrialSampleBadgeHtml(it);
 
                 if (it.type === 'single') {
                     const studyUrl = buildAnkiStudyAppUrl(it, it.title || it.name || 'Anki Deck');
@@ -1857,7 +2003,10 @@
                         <div ${cardAttr} class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                             <button type="button" onclick="toggleMediaCard('anki', '${escapeHtml(cardKey)}')"
                                 class="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-gray-50/80 transition">
-                                <div class="font-bold text-gray-900 text-sm sm:text-base break-words leading-snug">${escapeHtml(it.title || it.name)}</div>
+                                <div class="min-w-0 flex flex-col items-start gap-1">
+                                    ${trialBadge}
+                                    <div class="font-bold text-gray-900 text-sm sm:text-base break-words leading-snug">${escapeHtml(it.title || it.name)}</div>
+                                </div>
                                 <i class="fa-solid ${isOpen ? 'fa-chevron-up' : 'fa-chevron-down'} text-xs text-gray-400 shrink-0"></i>
                             </button>
                             <div class="${isOpen ? '' : 'hidden'} px-4 pb-4 pt-2 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -1884,7 +2033,10 @@
                         <button type="button" onclick="toggleMediaCard('anki', '${escapeHtml(cardKey)}')"
                             class="w-full px-4 py-3.5 flex items-center justify-between gap-3 text-left hover:bg-gray-50/80 transition">
                             <div class="min-w-0 flex flex-col items-start gap-1">
-                                <span class="inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-purple-100 text-purple-700 shrink-0">${escapeHtml(t('bundleAnki'))}</span>
+                                <div class="flex items-center gap-1.5 flex-wrap">
+                                    ${trialBadge}
+                                    <span class="inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-purple-100 text-purple-700 shrink-0">${escapeHtml(t('bundleAnki'))}</span>
+                                </div>
                                 <span class="font-bold text-gray-900 text-sm sm:text-base break-words leading-snug">${escapeHtml(it.title || it.name)}</span>
                             </div>
                             <i class="fa-solid ${isOpen ? 'fa-chevron-up' : 'fa-chevron-down'} text-xs text-gray-400 shrink-0"></i>
@@ -1963,9 +2115,12 @@
 
             listEl.innerHTML = items.map((it, idx) => {
                 const cardKey = getCatalogCardKey(it, idx);
+                const cardAttr = it.videoId ? `data-video-card="pdf-${escapeHtml(it.videoId)}"` : '';
+                if (it.locked) {
+                    return buildLockedMediaCardHtml(it, cardAttr, 1, t('bundlePdf'), 'bg-rose-100 text-rose-700');
+                }
                 const isOpen = expanded.has(cardKey) || langFilter !== 'ALL' || q !== '';
                 const crossBtns = buildCrossNavButtonsHtml(it.videoId, 'pdf');
-                const cardAttr = it.videoId ? `data-video-card="pdf-${escapeHtml(it.videoId)}"` : '';
 
                 if (it.type === 'single') {
                     return `
@@ -2062,23 +2217,43 @@
             const isFav = favSet.has(ls.videoId);
             const durMin = ls.totalDurationSec ? `${Math.round(ls.totalDurationSec / 60)} min` : '';
             const thumbUrl = `https://i.ytimg.com/vi/${encodeURIComponent(ls.videoId)}/mqdefault.jpg`;
+            const isLocked = Boolean(ls.locked);
+            const reqLevel = Number(ls.requiredLevel) || 3;
+            const clickAttr = isLocked
+                ? `openUpgradeModal(${reqLevel})`
+                : `openLessonInWebApp('${escapeHtml(ls.videoId)}')`;
             return `
-                <div onclick="openLessonInWebApp('${escapeHtml(ls.videoId)}')"
-                     class="lesson-card-item bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden cursor-pointer flex flex-col group">
+                <div onclick="${clickAttr}"
+                     class="lesson-card-item ${isLocked ? 'bg-gray-50/90 border-gray-200/80' : 'bg-white border-gray-100'} rounded-2xl border shadow-sm hover:shadow-md transition overflow-hidden cursor-pointer flex flex-col group">
                     <div class="relative aspect-video bg-gray-900 overflow-hidden">
                         <img src="${thumbUrl}" alt="${escapeHtml(ls.title || ls.videoId)}" loading="lazy"
                              onload="if (this.naturalWidth <= 120) this.closest('.lesson-card-item').classList.add('hidden');"
                              onerror="this.closest('.lesson-card-item').classList.add('hidden');"
-                             class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
-                        <button type="button" onclick="toggleWebAppFav('${escapeHtml(ls.videoId)}', event)"
-                            class="absolute top-2 right-2 w-8 h-8 rounded-full bg-black/55 hover:bg-black/75 flex items-center justify-center transition"
-                            title="Favorite">
-                            <i class="fa-solid fa-star text-xs ${isFav ? 'text-amber-400' : 'text-white/80'}"></i>
-                        </button>
+                             class="w-full h-full object-cover ${isLocked ? 'opacity-65 grayscale-[25%]' : 'group-hover:scale-[1.02]'} transition-transform duration-300">
+                        ${isLocked ? `
+                            <div class="absolute inset-0 bg-black/25 flex items-center justify-center">
+                                <span class="px-3 py-1.5 rounded-full bg-black/75 text-amber-300 text-xs font-bold shadow flex items-center gap-1.5">
+                                    <i class="fa-solid fa-lock text-[11px]"></i>
+                                    <span>${escapeHtml(tLock('badge', { level: reqLevel }))}</span>
+                                </span>
+                            </div>
+                        ` : `
+                            ${ls.isTrialSample ? `
+                                <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold shadow flex items-center gap-1">
+                                    <i class="fa-solid fa-sparkles text-[9px]"></i>
+                                    <span>${escapeHtml(tLock('freeBadge'))}</span>
+                                </span>
+                            ` : ''}
+                            <button type="button" onclick="toggleWebAppFav('${escapeHtml(ls.videoId)}', event)"
+                                class="absolute top-2 right-2 w-8 h-8 rounded-full bg-black/55 hover:bg-black/75 flex items-center justify-center transition"
+                                title="Favorite">
+                                <i class="fa-solid fa-star text-xs ${isFav ? 'text-amber-400' : 'text-white/80'}"></i>
+                            </button>
+                        `}
                         ${durMin ? `<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/75 text-white text-[10px] font-semibold">${durMin}</span>` : ''}
                     </div>
                     <div class="p-3.5 flex-1 flex flex-col justify-between gap-1">
-                        <div class="font-bold text-gray-900 text-sm break-words leading-snug">${escapeHtml(ls.title || ls.videoId)}</div>
+                        <div class="font-bold ${isLocked ? 'text-gray-600' : 'text-gray-900'} text-sm break-words leading-snug">${escapeHtml(ls.title || ls.videoId)}</div>
                         <div class="text-[11px] text-gray-400">${ls.totalLines ? `${ls.totalLines} lines` : escapeHtml(ls.videoId)}</div>
                     </div>
                 </div>
@@ -2135,6 +2310,11 @@
         }
 
         function openLessonInWebApp(videoId) {
+            const targetLesson = (portalState.catalog?.lessons || []).find(ls => ls.videoId === videoId);
+            if (targetLesson && targetLesson.locked) {
+                openUpgradeModal(targetLesson.requiredLevel || 3);
+                return;
+            }
             switchTab('webapp');
             const g = document.getElementById('webapp-gallery');
             const s = document.getElementById('webapp-study');
@@ -2151,7 +2331,7 @@
         // =========================================================
         function renderLessonSelector() {
             const sel = document.getElementById('lesson-selector');
-            const lessons = portalState.catalog?.lessons || [];
+            const lessons = (portalState.catalog?.lessons || []).filter(ls => !ls.locked);
             sel.innerHTML = '';
 
             if (lessons.length === 0) {

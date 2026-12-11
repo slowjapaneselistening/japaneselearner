@@ -1099,5 +1099,199 @@ window.PORTAL_I18N = {
         "s3Ios": "iPhone / iPad: otwórz aplikację Pliki (lub Pobrane w Safari), stuknij plik .apkg, a następnie Udostępnij -> Otwórz w Anki.",
         "s3Pc": "PC (Windows / Mac): wystarczy dwukrotnie kliknąć pobrany plik .apkg, aby go zaimportować."
     }
+},
+    lock: {
+    "ja": {
+        "badge": "レベル{level}〜",
+        "freeBadge": "無料お試し",
+        "title": "レベル{level}からご利用できます",
+        "desc": "このコンテンツはYouTubeメンバーシップのレベル{level}（{plan}）以上からご利用いただけます。",
+        "joinBtn": "YouTubeメンバーシップを見る",
+        "closeBtn": "閉じる"
+    },
+    "en": {
+        "badge": "Level {level}+",
+        "freeBadge": "FREE",
+        "title": "Available from Level {level}",
+        "desc": "This content is available for YouTube Membership Level {level} ({plan}) and above.",
+        "joinBtn": "View YouTube Membership",
+        "closeBtn": "Close"
+    },
+    "zh-Hant": {
+        "badge": "等級 {level}+",
+        "freeBadge": "免費試用",
+        "title": "等級 {level} 以上即可使用",
+        "desc": "此內容需加入 YouTube 會員等級 {level}（{plan}）以上方可使用。",
+        "joinBtn": "查看 YouTube 會員方案",
+        "closeBtn": "關閉"
+    },
+    "zh-Hans": {
+        "badge": "等级 {level}+",
+        "freeBadge": "免费试用",
+        "title": "等级 {level} 起即可使用",
+        "desc": "此内容需加入 YouTube 会员等级 {level}（{plan}）及以上方可使用。",
+        "joinBtn": "查看 YouTube 会员方案",
+        "closeBtn": "关闭"
+    },
+    "ko": {
+        "badge": "레벨 {level}+",
+        "freeBadge": "무료 체험",
+        "title": "레벨 {level}부터 이용할 수 있습니다",
+        "desc": "이 콘텐츠는 YouTube 멤버십 레벨 {level}({plan}) 이상부터 이용할 수 있습니다.",
+        "joinBtn": "YouTube 멤버십 보기",
+        "closeBtn": "닫기"
+    },
+    "id": {
+        "badge": "Level {level}+",
+        "freeBadge": "GRATIS",
+        "title": "Tersedia mulai Level {level}",
+        "desc": "Konten ini tersedia untuk keanggotaan YouTube Level {level} ({plan}) ke atas.",
+        "joinBtn": "Lihat Membership YouTube",
+        "closeBtn": "Tutup"
+    },
+    "vi": {
+        "badge": "Cấp {level}+",
+        "freeBadge": "MIỄN PHÍ",
+        "title": "Có thể sử dụng từ Cấp {level}",
+        "desc": "Nội dung này dành cho hội viên YouTube từ Cấp {level} ({plan}) trở lên.",
+        "joinBtn": "Xem gói hội viên YouTube",
+        "closeBtn": "Đóng"
+    },
+    "th": {
+        "badge": "ระดับ {level}+",
+        "freeBadge": "ทดลองฟรี",
+        "title": "ใช้งานได้ตั้งแต่ระดับ {level} ขึ้นไป",
+        "desc": "เนื้อหานี้เปิดให้ใช้งานสำหรับสมาชิก YouTube ระดับ {level} ({plan}) ขึ้นไป",
+        "joinBtn": "ดูแผนสมาชิก YouTube",
+        "closeBtn": "ปิด"
+    },
+    "es": {
+        "badge": "Nivel {level}+",
+        "freeBadge": "GRATIS",
+        "title": "Disponible desde el Nivel {level}",
+        "desc": "Este contenido está disponible para miembros de YouTube de Nivel {level} ({plan}) o superior.",
+        "joinBtn": "Ver membresía de YouTube",
+        "closeBtn": "Cerrar"
+    },
+    "pt": {
+        "badge": "Nível {level}+",
+        "freeBadge": "GRÁTIS",
+        "title": "Disponível a partir do Nível {level}",
+        "desc": "Este conteúdo está disponível para membros do YouTube do Nível {level} ({plan}) ou superior.",
+        "joinBtn": "Ver assinatura do YouTube",
+        "closeBtn": "Fechar"
+    },
+    "fr": {
+        "badge": "Niveau {level}+",
+        "freeBadge": "GRATUIT",
+        "title": "Disponible à partir du Niveau {level}",
+        "desc": "Ce contenu est réservé aux membres YouTube de Niveau {level} ({plan}) et supérieur.",
+        "joinBtn": "Voir l'abonnement YouTube",
+        "closeBtn": "Fermer"
+    },
+    "km": {
+        "badge": "កម្រិត {level}+",
+        "freeBadge": "សាកល្បងឥតគិតថ្លៃ",
+        "title": "អាចប្រើបានចាប់ពីកម្រិត {level} ឡើងទៅ",
+        "desc": "មាតិកានេះអាចប្រើបានសម្រាប់សមាជិក YouTube កម្រិត {level} ({plan}) ឡើងទៅ។",
+        "joinBtn": "មើលសមាជិកភាព YouTube",
+        "closeBtn": "បិទ"
+    },
+    "my": {
+        "badge": "အဆင့် {level}+",
+        "freeBadge": "အခမဲ့",
+        "title": "အဆင့် {level} မှစ၍ အသုံးပြုနိုင်ပါသည်",
+        "desc": "ဤအကြောင်းအရာကို YouTube Membership အဆင့် {level} ({plan}) နှင့်အထက်တွင် အသုံးပြုနိုင်ပါသည်။",
+        "joinBtn": "YouTube Membership ကြည့်ရန်",
+        "closeBtn": "ပိတ်ရန်"
+    },
+    "ne": {
+        "badge": "लेभल {level}+",
+        "freeBadge": "निःशुल्क",
+        "title": "लेभल {level} बाट उपलब्ध छ",
+        "desc": "यो सामग्री YouTube Membership लेभल {level} ({plan}) र माथिका सदस्यहरूका लागि उपलब्ध छ।",
+        "joinBtn": "YouTube Membership हेर्नुहोस्",
+        "closeBtn": "बन्द गर्नुहोस्"
+    },
+    "bn": {
+        "badge": "লেভেল {level}+",
+        "freeBadge": "ফ্রি",
+        "title": "লেভেল {level} থেকে ব্যবহার করা যাবে",
+        "desc": "এই কন্টেন্টটি YouTube Membership লেভেল {level} ({plan}) এবং তার উপরের সদস্যদের জন্য উপলব্ধ।",
+        "joinBtn": "YouTube Membership দেখুন",
+        "closeBtn": "বন্ধ করুন"
+    },
+    "si": {
+        "badge": "මට්ටම {level}+",
+        "freeBadge": "නොමිලේ",
+        "title": "මට්ටම {level} සිට භාවිතා කළ හැක",
+        "desc": "මෙම අන්තර්ගතය YouTube Membership මට්ටම {level} ({plan}) සහ ඊට ඉහළ සාමාජිකයින් සඳහා ලබා ගත හැක.",
+        "joinBtn": "YouTube Membership බලන්න",
+        "closeBtn": "වසන්න"
+    },
+    "hi": {
+        "badge": "लेवल {level}+",
+        "freeBadge": "फ्री",
+        "title": "लेवल {level} से उपलब्ध है",
+        "desc": "यह सामग्री YouTube Membership लेवल {level} ({plan}) और उससे ऊपर के सदस्यों के लिए उपलब्ध है।",
+        "joinBtn": "YouTube Membership देखें",
+        "closeBtn": "बंद करें"
+    },
+    "ta": {
+        "badge": "நிலை {level}+",
+        "freeBadge": "இலவசம்",
+        "title": "நிலை {level} முதல் பயன்படுத்தலாம்",
+        "desc": "இந்த உள்ளடக்கம் YouTube Membership நிலை {level} ({plan}) மற்றும் அதற்கு மேற்பட்ட உறுப்பினர்களுக்குக் கிடைக்கும்.",
+        "joinBtn": "YouTube Membership காண்க",
+        "closeBtn": "மூடு"
+    },
+    "ar": {
+        "badge": "المستوى {level}+",
+        "freeBadge": "مجاني",
+        "title": "متاح ابتداءً من المستوى {level}",
+        "desc": "هذا المحتوى متاح لأعضاء YouTube من المستوى {level} ({plan}) فما فوق.",
+        "joinBtn": "عرض عضوية YouTube",
+        "closeBtn": "إغلاق"
+    },
+    "ru": {
+        "badge": "Уровень {level}+",
+        "freeBadge": "БЕСПЛАТНО",
+        "title": "Доступно с уровня {level}",
+        "desc": "Этот контент доступен участникам YouTube Membership уровня {level} ({plan}) и выше.",
+        "joinBtn": "Открыть спонсорство YouTube",
+        "closeBtn": "Закрыть"
+    },
+    "ms": {
+        "badge": "Tahap {level}+",
+        "freeBadge": "PERCUMA",
+        "title": "Tersedia dari Tahap {level}",
+        "desc": "Kandungan ini tersedia untuk ahli YouTube Membership Tahap {level} ({plan}) dan ke atas.",
+        "joinBtn": "Lihat Keahlian YouTube",
+        "closeBtn": "Tutup"
+    },
+    "de": {
+        "badge": "Stufe {level}+",
+        "freeBadge": "KOSTENLOS",
+        "title": "Verfügbar ab Stufe {level}",
+        "desc": "Dieser Inhalt ist ab YouTube-Mitgliedschaft Stufe {level} ({plan}) verfügbar.",
+        "joinBtn": "YouTube-Mitgliedschaft ansehen",
+        "closeBtn": "Schließen"
+    },
+    "it": {
+        "badge": "Livello {level}+",
+        "freeBadge": "GRATIS",
+        "title": "Disponibile dal Livello {level}",
+        "desc": "Questo contenuto è disponibile per i membri YouTube di Livello {level} ({plan}) o superiore.",
+        "joinBtn": "Vedi abbonamento YouTube",
+        "closeBtn": "Chiudi"
+    },
+    "pl": {
+        "badge": "Poziom {level}+",
+        "freeBadge": "DARMOWE",
+        "title": "Dostępne od Poziomu {level}",
+        "desc": "Ta treść jest dostępna dla członków YouTube od Poziomu {level} ({plan}) wzwyż.",
+        "joinBtn": "Zobacz członkostwo YouTube",
+        "closeBtn": "Zamknij"
+    }
 }
 };
