@@ -1302,7 +1302,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "無料PDF ＆ 無料学習ページ",
         "freeSectionSub": "GitHubの無料PDFダウンロードと無料学習ページをここからすぐ開けます。",
         "spotlightTitle": "選択中の動画",
-        "searchPhUrl": "タイトル・動画ID・YouTube URLで検索..."
+        "searchPhUrl": "タイトル・動画ID・YouTube URLで検索...",
+        "trialBtn": "フリートライアル ＆ 無料PDF（パスコード不要）",
+        "trialBanner": "フリートライアル ＆ 無料PDFモード — YouTubeメンバーシップで全レッスン解放！"
     },
     "en": {
         "freePdfBtn": "Free PDF",
@@ -1311,7 +1313,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "Free PDF & Free Study Pages",
         "freeSectionSub": "Download free GitHub PDFs and open free study pages directly here.",
         "spotlightTitle": "Selected Video",
-        "searchPhUrl": "Search title, video ID, or paste YouTube URL..."
+        "searchPhUrl": "Search title, video ID, or paste YouTube URL...",
+        "trialBtn": "Free Trial & Free PDF (No Passcode)",
+        "trialBanner": "Free Trial & Free PDF Mode — Join YouTube Membership to unlock all lessons!"
     },
     "zh-Hant": {
         "freePdfBtn": "免費 PDF",
@@ -1320,7 +1324,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "免費 PDF 與免費學習頁",
         "freeSectionSub": "直接在此下載 GitHub 免費 PDF 並開啟免費學習頁面。",
         "spotlightTitle": "已選擇的影片",
-        "searchPhUrl": "搜尋標題、影片 ID 或貼上 YouTube 網址..."
+        "searchPhUrl": "搜尋標題、影片 ID 或貼上 YouTube 網址...",
+        "trialBtn": "免費試用 ＆ 免費 PDF（免通行碼）",
+        "trialBanner": "免費試用 ＆ 免費 PDF 模式 — 加入 YouTube 會員解鎖所有課程！"
     },
     "zh-Hans": {
         "freePdfBtn": "免费 PDF",
@@ -1329,7 +1335,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "免费 PDF 与免费学习页",
         "freeSectionSub": "直接在此下载 GitHub 免费 PDF 并打开免费学习页面。",
         "spotlightTitle": "当前选择的视频",
-        "searchPhUrl": "搜索标题、视频 ID 或粘贴 YouTube 链接..."
+        "searchPhUrl": "搜索标题、视频 ID 或粘贴 YouTube 链接...",
+        "trialBtn": "免费试用 ＆ 免费 PDF（无需通行码）",
+        "trialBanner": "免费试用 ＆ 免费 PDF 模式 — 加入 YouTube 会员解锁全部课程！"
     },
     "ko": {
         "freePdfBtn": "무료 PDF",
@@ -1338,7 +1346,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "무료 PDF & 무료 학습 페이지",
         "freeSectionSub": "GitHub 무료 PDF 다운로드와 무료 학습 페이지를 이곳에서 바로 열 수 있습니다.",
         "spotlightTitle": "선택한 영상",
-        "searchPhUrl": "제목, 영상 ID 또는 YouTube URL 붙여넣기..."
+        "searchPhUrl": "제목, 영상 ID 또는 YouTube URL 붙여넣기...",
+        "trialBtn": "무료 체험 & 무료 PDF (패스코드 불필요)",
+        "trialBanner": "무료 체험 & 무료 PDF 모드 — YouTube 멤버십으로 모든 레슨을 잠금 해제하세요!"
     },
     "id": {
         "freePdfBtn": "PDF Gratis",
@@ -1347,7 +1357,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF Gratis & Halaman Belajar Gratis",
         "freeSectionSub": "Unduh PDF gratis GitHub dan buka halaman belajar gratis langsung di sini.",
         "spotlightTitle": "Video Dipilih",
-        "searchPhUrl": "Cari judul, ID video, atau tempel URL YouTube..."
+        "searchPhUrl": "Cari judul, ID video, atau tempel URL YouTube...",
+        "trialBtn": "Uji Coba Gratis & PDF Gratis (Tanpa Kode)",
+        "trialBanner": "Mode Uji Coba & PDF Gratis — Gabung Membership YouTube untuk membuka semua pelajaran!"
     },
     "vi": {
         "freePdfBtn": "PDF miễn phí",
@@ -1356,7 +1368,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF miễn phí & Trang học miễn phí",
         "freeSectionSub": "Tải PDF miễn phí trên GitHub và mở trang học miễn phí ngay tại đây.",
         "spotlightTitle": "Video đang chọn",
-        "searchPhUrl": "Tìm tiêu đề, ID video hoặc dán URL YouTube..."
+        "searchPhUrl": "Tìm tiêu đề, ID video hoặc dán URL YouTube...",
+        "trialBtn": "Dùng thử miễn phí & PDF miễn phí (Không cần mã)",
+        "trialBanner": "Chế độ Dùng thử & PDF miễn phí — Tham gia Hội viên YouTube để mở khóa tất cả bài học!"
     },
     "th": {
         "freePdfBtn": "PDF ฟรี",
@@ -1365,7 +1379,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF ฟรี และหน้าเรียนฟรี",
         "freeSectionSub": "ดาวน์โหลด PDF ฟรีจาก GitHub และเปิดหน้าเรียนฟรีได้ทันทีที่นี่",
         "spotlightTitle": "วิดีโอที่เลือก",
-        "searchPhUrl": "ค้นหาชื่อเรื่อง ID วิดีโอ หรือวางลิงก์ YouTube..."
+        "searchPhUrl": "ค้นหาชื่อเรื่อง ID วิดีโอ หรือวางลิงก์ YouTube...",
+        "trialBtn": "ทดลองใช้ฟรี & PDF ฟรี (ไม่ต้องใช้รหัส)",
+        "trialBanner": "โหมดทดลองใช้ฟรี & PDF ฟรี — สมัครสมาชิก YouTube เพื่อปลดล็อกทุกบทเรียน!"
     },
     "es": {
         "freePdfBtn": "PDF gratis",
@@ -1374,7 +1390,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF gratis y páginas de estudio gratis",
         "freeSectionSub": "Descarga los PDF gratuitos de GitHub y abre las páginas de estudio gratis aquí.",
         "spotlightTitle": "Video seleccionado",
-        "searchPhUrl": "Buscar título, ID o pegar URL de YouTube..."
+        "searchPhUrl": "Buscar título, ID o pegar URL de YouTube...",
+        "trialBtn": "Prueba gratuita y PDF gratis (Sin código)",
+        "trialBanner": "Modo Prueba gratuita y PDF gratis — ¡Únete a la membresía de YouTube para desbloquear todo!"
     },
     "pt": {
         "freePdfBtn": "PDF grátis",
@@ -1383,7 +1401,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF grátis e páginas de estudo grátis",
         "freeSectionSub": "Baixe os PDFs gratuitos do GitHub e abra as páginas de estudo grátis aqui.",
         "spotlightTitle": "Vídeo selecionado",
-        "searchPhUrl": "Pesquisar título, ID ou colar URL do YouTube..."
+        "searchPhUrl": "Pesquisar título, ID ou colar URL do YouTube...",
+        "trialBtn": "Teste grátis e PDF grátis (Sem código)",
+        "trialBanner": "Modo Teste grátis e PDF grátis — Assine o canal no YouTube para liberar todas as aulas!"
     },
     "fr": {
         "freePdfBtn": "PDF gratuit",
@@ -1392,7 +1412,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF gratuits & pages d'étude gratuites",
         "freeSectionSub": "Téléchargez les PDF gratuits GitHub et ouvrez les pages d'étude gratuites ici.",
         "spotlightTitle": "Vidéo sélectionnée",
-        "searchPhUrl": "Rechercher titre, ID ou coller une URL YouTube..."
+        "searchPhUrl": "Rechercher titre, ID ou coller une URL YouTube...",
+        "trialBtn": "Essai gratuit & PDF gratuit (Sans code)",
+        "trialBanner": "Mode Essai gratuit & PDF gratuit — Rejoignez l'abonnement YouTube pour tout débloquer !"
     },
     "km": {
         "freePdfBtn": "PDF ឥតគិតថ្លៃ",
@@ -1401,7 +1423,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF ឥតគិតថ្លៃ និងទំព័រសិក្សាឥតគិតថ្លៃ",
         "freeSectionSub": "ទាញយក PDF ឥតគិតថ្លៃពី GitHub និងបើកទំព័រសិក្សាឥតគិតថ្លៃនៅទីនេះ។",
         "spotlightTitle": "វីដេអូដែលបានជ្រើស",
-        "searchPhUrl": "ស្វែងរកចំណងជើង លេខសម្គាល់ ឬបិទភ្ជាប់ URL YouTube..."
+        "searchPhUrl": "ស្វែងរកចំណងជើង លេខសម្គាល់ ឬបិទភ្ជាប់ URL YouTube...",
+        "trialBtn": "សាកល្បងឥតគិតថ្លៃ និង PDF ឥតគិតថ្លៃ (មិនត្រូវការកូដ)",
+        "trialBanner": "របៀបសាកល្បង និង PDF ឥតគិតថ្លៃ — ចូលរួមសមាជិកភាព YouTube ដើម្បីដោះសោមេរៀនទាំងអស់!"
     },
     "my": {
         "freePdfBtn": "အခမဲ့ PDF",
@@ -1410,7 +1434,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "အခမဲ့ PDF နှင့် အခမဲ့လေ့လာရန်စာမျက်နှာများ",
         "freeSectionSub": "GitHub အခမဲ့ PDF များကို ဒေါင်းလုဒ်လုပ်ပြီး အခမဲ့လေ့လာရန်စာမျက်နှာကို ဤနေရာတွင် တိုက်ရိုက်ဖွင့်နိုင်ပါသည်။",
         "spotlightTitle": "ရွေးချယ်ထားသော ဗီဒီယို",
-        "searchPhUrl": "ခေါင်းစဉ်၊ ဗီဒီယို ID သို့မဟုတ် YouTube URL ဖြင့်ရှာပါ..."
+        "searchPhUrl": "ခေါင်းစဉ်၊ ဗီဒီယို ID သို့မဟုတ် YouTube URL ဖြင့်ရှာပါ...",
+        "trialBtn": "အခမဲ့စမ်းသုံးရန် နှင့် အခမဲ့ PDF (ကုဒ်မလိုပါ)",
+        "trialBanner": "အခမဲ့စမ်းသုံးရန် နှင့် အခမဲ့ PDF မုဒ် — သင်ခန်းစာအားလုံးအတွက် YouTube Membership ဝင်ပါ!"
     },
     "ne": {
         "freePdfBtn": "निःशुल्क PDF",
@@ -1419,7 +1445,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "निःशुल्क PDF र निःशुल्क अध्ययन पृष्ठहरू",
         "freeSectionSub": "यहाँबाट सिधै GitHub निःशुल्क PDF डाउनलोड गर्नुहोस् र निःशुल्क अध्ययन पृष्ठ खोल्नुहोस्।",
         "spotlightTitle": "छानिएको भिडियो",
-        "searchPhUrl": "शीर्षक, भिडियो ID वा YouTube URL टाँसेर खोज्नुहोस्..."
+        "searchPhUrl": "शीर्षक, भिडियो ID वा YouTube URL टाँसेर खोज्नुहोस्...",
+        "trialBtn": "निःशुल्क ट्रायल र निःशुल्क PDF (कोड बिना)",
+        "trialBanner": "निःशुल्क ट्रायल र निःशुल्क PDF मोड — सबै पाठहरू खोल्न YouTube Membership मा सामेल हुनुहोस्!"
     },
     "bn": {
         "freePdfBtn": "ফ্রি PDF",
@@ -1428,7 +1456,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "ফ্রি PDF এবং ফ্রি স্টাডি পেজ",
         "freeSectionSub": "এখান থেকে সরাসরি GitHub ফ্রি PDF ডাউনলোড করুন এবং ফ্রি স্টাডি পেজ খুলুন।",
         "spotlightTitle": "নির্বাচিত ভিডিও",
-        "searchPhUrl": "শিরোনাম, ভিডিও ID বা YouTube URL পেস্ট করে খুঁজুন..."
+        "searchPhUrl": "শিরোনাম, ভিডিও ID বা YouTube URL পেস্ট করে খুঁজুন...",
+        "trialBtn": "ফ্রি ট্রায়াল ও ফ্রি PDF (কোড ছাড়াই)",
+        "trialBanner": "ফ্রি ট্রায়াল ও ফ্রি PDF মোড — সব লেসন আনলক করতে YouTube Membership-এ যোগ দিন!"
     },
     "si": {
         "freePdfBtn": "නොමිලේ PDF",
@@ -1437,7 +1467,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "නොමිලේ PDF සහ නොමිලේ අධ්‍යයන පිටු",
         "freeSectionSub": "මෙතැනින් සෘජුවම GitHub නොමිලේ PDF බාගත කර නොමිලේ අධ්‍යයන පිටු විවෘත කරන්න.",
         "spotlightTitle": "තෝරාගත් වීඩියෝව",
-        "searchPhUrl": "මාතෘකාව, වීඩියෝ ID හෝ YouTube URL අලවා සොයන්න..."
+        "searchPhUrl": "මාතෘකාව, වීඩියෝ ID හෝ YouTube URL අලවා සොයන්න...",
+        "trialBtn": "නොමිලේ අත්හදා බැලීම සහ නොමිලේ PDF (කේතයක් අවශ්‍ය නැත)",
+        "trialBanner": "නොමිලේ අත්හදා බැලීම සහ PDF ප්‍රකාරය — සියලු පාඩම් විවෘත කිරීමට YouTube Membership හා එක්වන්න!"
     },
     "hi": {
         "freePdfBtn": "फ्री PDF",
@@ -1446,7 +1478,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "फ्री PDF और फ्री स्टडी पेज",
         "freeSectionSub": "यहाँ से सीधे GitHub फ्री PDF डाउनलोड करें और फ्री स्टडी पेज खोलें।",
         "spotlightTitle": "चयनित वीडियो",
-        "searchPhUrl": "शीर्षक, वीडियो ID या YouTube URL पेस्ट करके खोजें..."
+        "searchPhUrl": "शीर्षक, वीडियो ID या YouTube URL पेस्ट करके खोजें...",
+        "trialBtn": "फ्री ट्रायल और फ्री PDF (बिना पासकोड)",
+        "trialBanner": "फ्री ट्रायल और फ्री PDF मोड — सभी लेसन अनलॉक करने के लिए YouTube Membership जॉइन करें!"
     },
     "ta": {
         "freePdfBtn": "இலவச PDF",
@@ -1455,7 +1489,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "இலவச PDF & இலவச படிப்புப் பக்கங்கள்",
         "freeSectionSub": "இங்கிருந்து நேரடியாக GitHub இலவச PDF பதிவிறக்கி இலவச படிப்புப் பக்கத்தைத் திறக்கவும்.",
         "spotlightTitle": "தேர்ந்தெடுக்கப்பட்ட வீடியோ",
-        "searchPhUrl": "தலைப்பு, வீடியோ ID அல்லது YouTube URL ஒட்டித் தேடுங்கள்..."
+        "searchPhUrl": "தலைப்பு, வீடியோ ID அல்லது YouTube URL ஒட்டித் தேடுங்கள்...",
+        "trialBtn": "இலவச சோதனை & இலவச PDF (குறியீடு தேவையில்லை)",
+        "trialBanner": "இலவச சோதனை & இலவச PDF பயன்முறை — அனைத்து பாடங்களையும் திறக்க YouTube Membership-இல் சேருங்கள்!"
     },
     "ar": {
         "freePdfBtn": "PDF مجاني",
@@ -1464,7 +1500,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "ملفات PDF وصفحات الدراسة المجانية",
         "freeSectionSub": "حمّل ملفات PDF المجانية من GitHub وافتح صفحات الدراسة المجانية مباشرة هنا.",
         "spotlightTitle": "الفيديو المحدد",
-        "searchPhUrl": "ابحث بالعنوان أو معرف الفيديو أو الصق رابط YouTube..."
+        "searchPhUrl": "ابحث بالعنوان أو معرف الفيديو أو الصق رابط YouTube...",
+        "trialBtn": "تجربة مجانية و PDF مجاني (بدون رمز)",
+        "trialBanner": "وضع التجربة المجانية و PDF المجاني — انضم لعضوية YouTube لفتح جميع الدروس!"
     },
     "ru": {
         "freePdfBtn": "Бесплатный PDF",
@@ -1473,7 +1511,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "Бесплатные PDF и страницы уроков",
         "freeSectionSub": "Скачивайте бесплатные PDF с GitHub и открывайте бесплатные страницы уроков прямо здесь.",
         "spotlightTitle": "Выбранное видео",
-        "searchPhUrl": "Поиск по названию, ID видео или URL YouTube..."
+        "searchPhUrl": "Поиск по названию, ID видео или URL YouTube...",
+        "trialBtn": "Бесплатный доступ и бесплатный PDF (без кода)",
+        "trialBanner": "Режим бесплатного доступа и PDF — оформите спонсорство YouTube, чтобы открыть все уроки!"
     },
     "ms": {
         "freePdfBtn": "PDF Percuma",
@@ -1482,7 +1522,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF Percuma & Halaman Belajar Percuma",
         "freeSectionSub": "Muat turun PDF percuma GitHub dan buka halaman belajar percuma terus di sini.",
         "spotlightTitle": "Video Dipilih",
-        "searchPhUrl": "Cari tajuk, ID video, atau tampal URL YouTube..."
+        "searchPhUrl": "Cari tajuk, ID video, atau tampal URL YouTube...",
+        "trialBtn": "Percubaan Percuma & PDF Percuma (Tanpa Kod)",
+        "trialBanner": "Mod Percubaan & PDF Percuma — Sertai Keahlian YouTube untuk membuka semua pelajaran!"
     },
     "de": {
         "freePdfBtn": "Gratis-PDF",
@@ -1491,7 +1533,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "Gratis-PDFs & Gratis-Lernseiten",
         "freeSectionSub": "Lade kostenlose GitHub-PDFs herunter und öffne kostenlose Lernseiten direkt hier.",
         "spotlightTitle": "Ausgewähltes Video",
-        "searchPhUrl": "Titel, Video-ID suchen oder YouTube-URL einfügen..."
+        "searchPhUrl": "Titel, Video-ID suchen oder YouTube-URL einfügen...",
+        "trialBtn": "Kostenlos testen & Gratis-PDF (Ohne Code)",
+        "trialBanner": "Kostenloser Test- & Gratis-PDF-Modus — Werde YouTube-Mitglied für alle Lektionen!"
     },
     "it": {
         "freePdfBtn": "PDF gratuito",
@@ -1500,7 +1544,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "PDF gratuiti e pagine studio gratuite",
         "freeSectionSub": "Scarica i PDF gratuiti da GitHub e apri le pagine di studio gratuite direttamente qui.",
         "spotlightTitle": "Video selezionato",
-        "searchPhUrl": "Cerca titolo, ID video o incolla URL YouTube..."
+        "searchPhUrl": "Cerca titolo, ID video o incolla URL YouTube...",
+        "trialBtn": "Prova gratuita e PDF gratuiti (Senza codice)",
+        "trialBanner": "Modalità Prova gratuita e PDF gratuiti — Unisciti all'abbonamento YouTube per sbloccare tutto!"
     },
     "pl": {
         "freePdfBtn": "Darmowy PDF",
@@ -1509,7 +1555,9 @@ window.PORTAL_I18N = {
         "freeSectionTitle": "Darmowe PDF-y i strony nauki",
         "freeSectionSub": "Pobieraj darmowe pliki PDF z GitHub i otwieraj darmowe strony nauki bezpośrednio tutaj.",
         "spotlightTitle": "Wybrane wideo",
-        "searchPhUrl": "Szukaj tytułu, ID wideo lub wklej URL YouTube..."
+        "searchPhUrl": "Szukaj tytułu, ID wideo lub wklej URL YouTube...",
+        "trialBtn": "Darmowy dostęp i darmowe PDF (Bez kodu)",
+        "trialBanner": "Tryb darmowego dostępu i PDF — dołącz do członkostwa YouTube, aby odblokować wszystkie lekcje!"
     }
 }
 };

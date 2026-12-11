@@ -109,7 +109,7 @@
                 <button id="trial-start-btn" type="button" onclick="startTrialMode()"
                     class="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-semibold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 text-xs sm:text-sm">
                     <i class="fa-solid fa-gift"></i>
-                    <span id="trial-btn-text">Free Trial (1 Lesson / No Passcode)</span>
+                    <span id="trial-btn-text">Free Trial & Free PDF (No Passcode)</span>
                 </button>
             </div>
         </div>
@@ -171,7 +171,7 @@
 
         <div id="trial-banner" class="hidden bg-emerald-50 border-b border-emerald-200 px-4 py-2 text-center text-xs sm:text-sm text-emerald-800 font-medium">
             <i class="fa-solid fa-sparkles mr-1 text-emerald-600"></i>
-            <span id="trial-banner-text">Free Trial Mode (1 Lesson Unlocked) — Join YouTube Membership for all lessons!</span>
+            <span id="trial-banner-text">Free Trial & Free PDF Mode — Join YouTube Membership to unlock all lessons!</span>
         </div>
 
         <!-- ?v=動画ID で直接アクセスした場合の「今見ている動画」一発ピックアップカード -->
@@ -486,7 +486,7 @@
         </div>
     </div>
 
-    <script src="portal_i18n.js?v=20261211b"></script>
+    <script src="portal_i18n.js?v=20261211c"></script>
     <script>
         // =========================================================
         // ★ GAS 中継エンドポイント設定
@@ -1197,7 +1197,9 @@
                 freeSectionTitle: 'Free PDF & Free Study Pages',
                 freeSectionSub: 'Download free GitHub PDFs and open free study pages directly here.',
                 spotlightTitle: 'Selected Video',
-                searchPhUrl: 'Search title, video ID, or paste YouTube URL...'
+                searchPhUrl: 'Search title, video ID, or paste YouTube URL...',
+                trialBtn: 'Free Trial & Free PDF (No Passcode)',
+                trialBanner: 'Free Trial & Free PDF Mode — Join YouTube Membership to unlock all lessons!'
             };
             return (extraDict[lang] && extraDict[lang][key]) || (extraDict.en && extraDict.en[key]) || fallback[key] || key;
         }
@@ -1296,6 +1298,10 @@
             document.getElementById('auth-label').textContent = t('authLabel');
             document.getElementById('passcode-input').placeholder = t('authPlaceholder');
             document.getElementById('auth-submit-text').textContent = t('authSubmit');
+            const trialBtnTextEl = document.getElementById('trial-btn-text');
+            if (trialBtnTextEl) trialBtnTextEl.textContent = tExtra('trialBtn');
+            const trialBannerTextEl = document.getElementById('trial-banner-text');
+            if (trialBannerTextEl) trialBannerTextEl.textContent = tExtra('trialBanner');
 
             document.getElementById('nav-label-mp3').textContent = t('navMp3');
             document.getElementById('nav-label-anki').textContent = t('navAnki');
