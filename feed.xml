@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Sun, 13 Dec 2026 16:50:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:45:40 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Listen &amp; Learn: 10 Real Japan Travel &amp; Shop Dialogues | Slow Japanese (JLPT N5-N4)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/ekVyObvATm0.html</link>
+      <guid isPermaLink="false">sjl-ekVyObvATm0</guid>
+      <pubDate>Sun, 13 Dec 2026 22:44:54 +0000</pubDate>
+      <description>Master 10 essential real-life situations in Japan! 🇯🇵 From paying with an IC card at a convenience store and buying a train ticket, to ordering ramen, visiting an izakaya, and asking at the station lost &amp; found—practice slow, natural Japanese conversations you can use right away.
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=ekVyObvATm0
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/ekVyObvATm0.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v219.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Listen &amp; Learn: 10 Real Japan Travel &amp; Shop Dialogues | Slow Japanese (JLPT N5-N4)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master 10 essential real-life situations in Japan! 🇯🇵 From paying with an IC card at a convenience store and buying a train ticket, to ordering ramen, visiting an izakaya, and asking at the station lost &amp; found—practice slow, natural Japanese conversations you can use right away.
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=ekVyObvATm0
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/ekVyObvATm0.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v219.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>39:50</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/ekVyObvATm0.mp3" length="38233799" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Listen &amp; Learn: 10 Real Japan Travel &amp; Shop Dialogues | Slow Japanese (JLPT N5-N4)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/jmgFR0_-FL0.html</link>
