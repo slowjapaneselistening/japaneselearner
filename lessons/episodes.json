@@ -596,5 +596,18 @@
     "mp3_bytes": 37515223,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/Ve2QLNFGc38.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v217.0.0"
+  },
+  {
+    "id": "bOOWkOCKDPM",
+    "video_id": "bOOWkOCKDPM",
+    "title": "Anna's Japan Study Abroad Ep.6: Fake Girlfriend for a Day?! | Slow Japanese (JLPT N5)",
+    "summary": "Season 2 of Anna's Japan Study Abroad Diary begins! 🇯🇵 In Episode 6 (8 chapters), Yuto asks Anna to pretend to be his girlfriend in front of his worried mom—leading to a hilarious lunch, a surprise run-in with Jiu, and a heartwarming secret!",
+    "category": "dialogue",
+    "published_iso": "2026-12-13T01:11:01.082394+00:00",
+    "pub_date_rfc2822": "Sun, 13 Dec 2026 01:11:01 +0000",
+    "duration_sec": 2507,
+    "mp3_bytes": 40120363,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/bOOWkOCKDPM.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v218.0.0"
   }
 ]
