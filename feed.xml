@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Sun, 13 Dec 2026 01:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:12:35 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Anna's Japan Study Abroad Ep.6: Fake Girlfriend for a Day?! | Slow Japanese (JLPT N5)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/bOOWkOCKDPM.html</link>
+      <guid isPermaLink="false">sjl-bOOWkOCKDPM</guid>
+      <pubDate>Sun, 13 Dec 2026 01:11:01 +0000</pubDate>
+      <description>Season 2 of Anna's Japan Study Abroad Diary begins! 🇯🇵 In Episode 6 (8 chapters), Yuto asks Anna to pretend to be his girlfriend in front of his worried mom—leading to a hilarious lunch, a surprise run-in with Jiu, and a heartwarming secret!
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=bOOWkOCKDPM
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/bOOWkOCKDPM.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v218.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Anna's Japan Study Abroad Ep.6: Fake Girlfriend for a Day?! | Slow Japanese (JLPT N5)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Season 2 of Anna's Japan Study Abroad Diary begins! 🇯🇵 In Episode 6 (8 chapters), Yuto asks Anna to pretend to be his girlfriend in front of his worried mom—leading to a hilarious lunch, a surprise run-in with Jiu, and a heartwarming secret!
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=bOOWkOCKDPM
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/bOOWkOCKDPM.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v218.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>41:47</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/bOOWkOCKDPM.mp3" length="40120363" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Anna's Japan Study Abroad Ep.5: Retro Cafe &amp; Working Seniors in Japan | Slow Japanese (JLPT N5)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/Ve2QLNFGc38.html</link>
