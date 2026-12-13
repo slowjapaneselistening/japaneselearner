@@ -609,5 +609,18 @@
     "mp3_bytes": 40120363,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/bOOWkOCKDPM.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v218.0.0"
+  },
+  {
+    "id": "jmgFR0_-FL0",
+    "video_id": "jmgFR0_-FL0",
+    "title": "Listen & Learn: 10 Real Japan Travel & Shop Dialogues | Slow Japanese (JLPT N5-N4)",
+    "summary": "Master 10 essential real-life situations in Japan! 🇯🇵 From paying with an IC card at a convenience store and buying a train ticket, to ordering ramen, visiting an izakaya, and asking at the station lost & found—practice slow, natural Japanese conversations you can use right away.",
+    "category": "dialogue",
+    "published_iso": "2026-12-13T16:49:43.133511+00:00",
+    "pub_date_rfc2822": "Sun, 13 Dec 2026 16:49:43 +0000",
+    "duration_sec": 2390,
+    "mp3_bytes": 38233799,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/jmgFR0_-FL0.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v219.0.0"
   }
 ]
