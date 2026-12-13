@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Fri, 11 Dec 2026 19:27:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:09:04 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Anna's Japan Study Abroad Ep.5: Retro Cafe &amp; Working Seniors in Japan | Slow Japanese (JLPT N5)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/Ve2QLNFGc38.html</link>
+      <guid isPermaLink="false">sjl-Ve2QLNFGc38</guid>
+      <pubDate>Sun, 13 Dec 2026 01:07:37 +0000</pubDate>
+      <description>Follow Anna's study abroad journey in Japan! 🇯🇵 In Episode 5 (8 chapters), Anna visits a quiet retro cafe, returns a forgotten blue file to Ryo, gets mistaken for a new intern by Chloe, and connects with all 9 friends in town! 💬 Thank you for watching! If this story helped you, please leave a commen
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=Ve2QLNFGc38
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/Ve2QLNFGc38.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v217.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Anna's Japan Study Abroad Ep.5: Retro Cafe &amp; Working Seniors in Japan | Slow Japanese (JLPT N5)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Follow Anna's study abroad journey in Japan! 🇯🇵 In Episode 5 (8 chapters), Anna visits a quiet retro cafe, returns a forgotten blue file to Ryo, gets mistaken for a new intern by Chloe, and connects with all 9 friends in town! 💬 Thank you for watching! If this story helped you, please leave a commen
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=Ve2QLNFGc38
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/Ve2QLNFGc38.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v217.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>39:05</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/Ve2QLNFGc38.mp3" length="37515223" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Listen &amp; Learn: Minna no Nihongo Lessons 1-25 Grammar in Order | Mystery Story (JLPT N5)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/yNzERFYVQfI.html</link>
