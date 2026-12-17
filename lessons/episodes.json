@@ -674,5 +674,18 @@
     "mp3_bytes": 24655558,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/KUJ8zmyIen4.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v221.0.0"
+  },
+  {
+    "id": "nPbZoFXK7NI",
+    "video_id": "nPbZoFXK7NI",
+    "title": "Listen & Learn: 52 Japanese Words for Family, Dating & Coworkers | Slow Japanese (JLPT N5-N4)",
+    "summary": "Master practical Japanese vocabulary for everyday relationships! 🇯🇵 This video covers 52 essential words and example sentences about family, dating, friends, and coworkers, spoken at normal and slow speeds (JLPT N4 / N5-N4). 💬 Thank you for watching! If this lesson helped you, please leave a comment",
+    "category": "vocab",
+    "published_iso": "2026-12-17T00:57:58.035913+00:00",
+    "pub_date_rfc2822": "Thu, 17 Dec 2026 00:57:58 +0000",
+    "duration_sec": 1540,
+    "mp3_bytes": 24636750,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/nPbZoFXK7NI.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v221.0.0"
   }
 ]
