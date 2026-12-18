@@ -726,5 +726,18 @@
     "mp3_bytes": 69524731,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/S-kc1VndZL0.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v224.0.0"
+  },
+  {
+    "id": "r-XKz1CiSKQ",
+    "video_id": "r-XKz1CiSKQ",
+    "title": "Listen & Learn: 70 Daily Japanese Reactions & Aizuchi | Slow Japanese (JLPT N5-N4)",
+    "summary": "Master practical Japanese through natural everyday reactions! 🇯🇵 This video covers 70 essential Japanese reactions and aizuchi phrases used daily by native speakers, suitable for beginner to pre-intermediate learners (JLPT N5-N4). 💬 Thank you for watching! If this lesson helped you, please leave a c",
+    "category": "phrase",
+    "published_iso": "2026-12-18T15:58:45.328443+00:00",
+    "pub_date_rfc2822": "Fri, 18 Dec 2026 15:58:45 +0000",
+    "duration_sec": 805,
+    "mp3_bytes": 12877050,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/r-XKz1CiSKQ.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v225.0.0"
   }
 ]
