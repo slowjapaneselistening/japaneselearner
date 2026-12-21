@@ -7,7 +7,7 @@
     <copyright>© 2026 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Mon, 21 Dec 2026 06:44:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:45:16 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Listen &amp; Learn: 50 Daily Japanese Verbs for Trains, Cafes &amp; Real Life | Slow Japanese (JLPT N3)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/b5zpZIHVF4A.html</link>
+      <guid isPermaLink="false">sjl-b5zpZIHVF4A</guid>
+      <pubDate>Mon, 21 Dec 2026 07:44:09 +0000</pubDate>
+      <description>Master practical Japanese through natural everyday verbs! 🇯🇵 This video covers 50 essential JLPT N3 verbs you hear daily in Japan—at train stations, cafes, work, and everyday life—with natural example sentences (JLPT N3). 💬 Thank you for watching! If this lesson helped you, please leave a comment—it
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=b5zpZIHVF4A
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/b5zpZIHVF4A.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v229.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Listen &amp; Learn: 50 Daily Japanese Verbs for Trains, Cafes &amp; Real Life | Slow Japanese (JLPT N3)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master practical Japanese through natural everyday verbs! 🇯🇵 This video covers 50 essential JLPT N3 verbs you hear daily in Japan—at train stations, cafes, work, and everyday life—with natural example sentences (JLPT N3). 💬 Thank you for watching! If this lesson helped you, please leave a comment—it
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=b5zpZIHVF4A
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/b5zpZIHVF4A.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v229.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>24:57</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/b5zpZIHVF4A.mp3" length="23946281" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Listen &amp; Learn: Japanese Honne &amp; Tatemae on a New Year Home Visit | Slow Japanese (JLPT N5-N4)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/KBD21PblEH4.html</link>
