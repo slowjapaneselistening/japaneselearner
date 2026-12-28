@@ -882,5 +882,18 @@
     "mp3_bytes": 53511879,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/oMXD7V7afIA.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v236.0.0"
+  },
+  {
+    "id": "a-5-A5mk1xA",
+    "video_id": "a-5-A5mk1xA",
+    "title": "Listen & Learn: Kamakura Blue Balloon, Kobe Cafe & Japan Life | Slow Japanese (JLPT N5-N4)",
+    "summary": "Master practical Japanese through natural dialogues! 🇯🇵 This video covers essential everyday conversations suitable for beginner to intermediate learners (JLPT N5-N4). 💬 Thank you for watching! If this lesson helped you, please leave a comment—it keeps me motivated! 😊",
+    "category": "dialogue",
+    "published_iso": "2026-12-28T16:06:32.470309+00:00",
+    "pub_date_rfc2822": "Mon, 28 Dec 2026 16:06:32 +0000",
+    "duration_sec": 9072,
+    "mp3_bytes": 145151102,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/a-5-A5mk1xA.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v239.0.0"
   }
 ]
