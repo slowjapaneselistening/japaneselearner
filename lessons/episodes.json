@@ -895,5 +895,18 @@
     "mp3_bytes": 145151102,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/a-5-A5mk1xA.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v239.0.0"
+  },
+  {
+    "id": "5ukD4ZzVDWI",
+    "video_id": "5ukD4ZzVDWI",
+    "title": "Listen & Learn: 60 Japanese Words for Shopping, Money & Daily Life | Slow Japanese (JLPT N4)",
+    "summary": "Master practical Japanese vocabulary for shopping, money, and daily life! 🇯🇵 This video covers 60 essential JLPT N4 words and example sentences about prices, discounts, banking, beauty salons, clothing, apartments, and home appliances, spoken at normal and slow speeds.",
+    "category": "vocab",
+    "published_iso": "2026-12-29T04:58:34.927447+00:00",
+    "pub_date_rfc2822": "Tue, 29 Dec 2026 04:58:34 +0000",
+    "duration_sec": 1570,
+    "mp3_bytes": 25119493,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/5ukD4ZzVDWI.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v240.0.0"
   }
 ]
