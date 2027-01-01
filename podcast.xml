@@ -7,7 +7,7 @@
     <copyright>© 2027 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Fri, 01 Jan 2027 10:18:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:22:22 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Listen &amp; Learn: Japanese Ordering Rules, Beppu Onsen Ryokan &amp; Fukuoka Trip | Slow Japanese (N5-N4)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/RI3EmOVRAu0.html</link>
+      <guid isPermaLink="false">sjl-RI3EmOVRAu0</guid>
+      <pubDate>Fri, 01 Jan 2027 10:19:47 +0000</pubDate>
+      <description>Master practical Japanese through natural travel &amp; dining dialogues! 🇯🇵 This compilation covers Japanese restaurant ordering rules, a winter Beppu Onsen Ryokan stay, and a race-against-time Fukuoka transit adventure—ideal for JLPT N5-N4 learners.
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=RI3EmOVRAu0
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/RI3EmOVRAu0.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v243.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Listen &amp; Learn: Japanese Ordering Rules, Beppu Onsen Ryokan &amp; Fukuoka Trip | Slow Japanese (N5-N4)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master practical Japanese through natural travel &amp; dining dialogues! 🇯🇵 This compilation covers Japanese restaurant ordering rules, a winter Beppu Onsen Ryokan stay, and a race-against-time Fukuoka transit adventure—ideal for JLPT N5-N4 learners.
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=RI3EmOVRAu0
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/RI3EmOVRAu0.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v243.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>02:33:48</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/RI3EmOVRAu0.mp3" length="147654259" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Listen &amp; Learn: Kyoto on a 5,000 Yen Budget (Kimono, Matcha &amp; Fushimi Inari) | Slow Japanese (N5-N4)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/fJK1qPYwa6U.html</link>
