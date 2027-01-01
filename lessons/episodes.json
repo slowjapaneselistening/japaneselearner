@@ -947,5 +947,18 @@
     "mp3_bytes": 51803262,
     "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/fJK1qPYwa6U.mp3",
     "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v242.0.0"
+  },
+  {
+    "id": "RI3EmOVRAu0",
+    "video_id": "RI3EmOVRAu0",
+    "title": "Listen & Learn: Japanese Ordering Rules, Beppu Onsen Ryokan & Fukuoka Trip | Slow Japanese (N5-N4)",
+    "summary": "Master practical Japanese through natural travel & dining dialogues! 🇯🇵 This compilation covers Japanese restaurant ordering rules, a winter Beppu Onsen Ryokan stay, and a race-against-time Fukuoka transit adventure—ideal for JLPT N5-N4 learners.",
+    "category": "dialogue",
+    "published_iso": "2027-01-01T10:19:47.122072+00:00",
+    "pub_date_rfc2822": "Fri, 01 Jan 2027 10:19:47 +0000",
+    "duration_sec": 9228,
+    "mp3_bytes": 147654259,
+    "mp3_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/RI3EmOVRAu0.mp3",
+    "pdf_url": "https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v243.0.0"
   }
 ]
