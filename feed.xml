@@ -4,10 +4,10 @@
     <title>Slow Japanese Kaiwa — Listening Practice</title>
     <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/</link>
     <language>ja</language>
-    <copyright>© 2026 Slow Japanese Kaiwa</copyright>
+    <copyright>© 2027 Slow Japanese Kaiwa</copyright>
     <description>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</description>
     <managingEditor>slowjapaneselistening.contact@gmail.com (Slow Japanese Kaiwa)</managingEditor>
-    <lastBuildDate>Thu, 31 Dec 2026 07:34:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:49:34 GMT</lastBuildDate>
     <atom:link href="https://slowjapaneselistening.github.io/japaneselearner/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Slow Japanese Kaiwa</itunes:author>
     <itunes:summary>Learn natural Japanese at a comfortable, slow pace! Each episode features real-life Japanese conversations, essential vocabulary, and practical phrases designed for JLPT N5-N4 beginners. Watch the full video with furigana subtitles and download free PDF scripts on YouTube and our website.</itunes:summary>
@@ -27,6 +27,29 @@
     <itunes:category text="Education">
       <itunes:category text="Language Learning"/>
     </itunes:category>
+    <item>
+      <title>Listen &amp; Learn: 65 Japanese Workplace Phrases for Reporting, Consulting &amp; Apologies (JLPT N2)</title>
+      <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/Cmi7wIVtkgM.html</link>
+      <guid isPermaLink="false">sjl-Cmi7wIVtkgM</guid>
+      <pubDate>Fri, 01 Jan 2027 05:48:58 +0000</pubDate>
+      <description>Master practical Japanese through natural workplace phrases! 🇯🇵 This video covers 65 essential polite expressions for reporting progress, consulting colleagues, making requests, and handling issues in a Japanese office (JLPT N2). 💬 Thank you for watching! If this lesson helped you, please leave a co
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=Cmi7wIVtkgM
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/Cmi7wIVtkgM.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v244.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</description>
+      <itunes:title>Listen &amp; Learn: 65 Japanese Workplace Phrases for Reporting, Consulting &amp; Apologies (JLPT N2)</itunes:title>
+      <itunes:author>Slow Japanese Kaiwa</itunes:author>
+      <itunes:summary>Master practical Japanese through natural workplace phrases! 🇯🇵 This video covers 65 essential polite expressions for reporting progress, consulting colleagues, making requests, and handling issues in a Japanese office (JLPT N2). 💬 Thank you for watching! If this lesson helped you, please leave a co
+
+▶ Watch Video with Furigana &amp; 23-Language Subtitles: https://www.youtube.com/watch?v=Cmi7wIVtkgM
+📖 Full Transcript &amp; Study Notes: https://slowjapaneselistening.github.io/japaneselearner/lessons/Cmi7wIVtkgM.html
+📄 Free PDF Script Download: https://github.com/slowjapaneselistening/japaneselearner/releases/tag/v244.0.0
+🌟 Member Portal (MP3 / Anki / WebApp / 23-Lang PDF): https://slowjapaneselistening.github.io/japaneselearner/</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>15:27</itunes:duration>
+      <enclosure url="https://github.com/slowjapaneselistening/japaneselearner/releases/download/podcast-audio/Cmi7wIVtkgM.mp3" length="14833099" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Listen &amp; Learn: Capsule Hotel, Sento, Izakaya Rules &amp; Deep Japan | Slow Japanese (JLPT N5-N4)</title>
       <link>https://slowjapaneselistening.github.io/japaneselearner/lessons/Qa2q22h6qJQ.html</link>
